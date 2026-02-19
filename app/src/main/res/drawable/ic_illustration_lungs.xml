@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    
+    <!-- Left Lung -->
+    <path
+        android:fillColor="@color/brand_accent_blue"
+        android:pathData="M95,40 C75,40 60,60 60,90 C60,110 75,120 95,120 L95,40 Z"
+        android:strokeColor="#1A2B3C"
+        android:strokeWidth="2"/>
+        
+    <!-- Right Lung -->
+    <path
+        android:fillColor="@color/brand_accent_blue"
+        android:pathData="M105,40 L105,120 C125,120 140,110 140,90 C140,60 125,40 105,40 Z"
+        android:strokeColor="#1A2B3C"
+        android:strokeWidth="2"/>
+        
+    <!-- Trachea -->
+    <path
+        android:pathData="M100,20 L100,60"
+        android:strokeColor="#1A2B3C"
+        android:strokeWidth="2"/>
+        
+    <!-- Decorative dots/air particles -->
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M50,70 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M160,110 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M130,80 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    
+</vector>

@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+  <!-- Blue Circle Background -->
+  <path
+      android:fillColor="@color/brand_light_blue"
+      android:pathData="M60,60m-60,0a60,60 0,1 1,120 0a60,60 0,1 1,-120 0"/>
+  
+  <!-- Simple Line/Nose/Lungs Logo (White) - approximated from image -->
+  <path
+      android:fillColor="@android:color/transparent"
+      android:strokeColor="#FFFFFF"
+      android:strokeWidth="2"
+      android:pathData="M60,40 v30 M50,60 q-10,10 -5,20 q5,10 15,0 M70,60 q10,10 5,20 q-5,10 -15,0"/>
+</vector>

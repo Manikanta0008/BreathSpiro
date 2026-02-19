@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background Ring -->
+    <item>
+        <shape android:shape="ring" android:thickness="8dp" android:useLevel="false">
+            <solid android:color="@color/bg_tint_green" /> <!-- Very light green -->
+        </shape>
+    </item>
+    <!-- Progress Ring -->
+    <item>
+        <rotate
+            android:fromDegrees="270"
+            android:toDegrees="270">
+            <shape
+                android:shape="ring"
+                android:thickness="8dp"
+                android:useLevel="true">
+                <solid android:color="@color/brand_success" /> <!-- Green 500/A700 -->
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

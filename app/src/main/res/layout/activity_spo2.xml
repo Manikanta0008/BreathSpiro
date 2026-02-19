@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    android:padding="24dp"
+    tools:context=".SpO2Activity">
+
+    <!-- Header -->
+    <ImageView
+        android:id="@+id/btn_back"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_arrow_back"
+        app:tint="@color/text_primary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/header_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="SpO₂ Level"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@+id/btn_back"
+        app:layout_constraintTop_toTopOf="@+id/btn_back"
+        app:layout_constraintBottom_toBottomOf="@+id/btn_back"/>
+
+    <TextView
+        android:id="@+id/step_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Step 5 of 7"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp"
+        app:layout_constraintStart_toStartOf="@+id/header_title"
+        app:layout_constraintTop_toBottomOf="@+id/header_title" />
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:layout_marginTop="16dp"
+        android:max="7"
+        android:progress="5"
+        android:progressTint="#2196F3"
+        app:layout_constraintTop_toBottomOf="@+id/step_indicator" />
+
+    <!-- Main Content -->
+    <TextView
+        android:id="@+id/main_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Blood Oxygen Level"
+        android:textColor="@color/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/progress_bar" />
+
+    <TextView
+        android:id="@+id/main_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Enter your SpO₂ reading from a pulse oximeter (if available)"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_title" />
+
+    <!-- Circular Indicator -->
+    <FrameLayout
+        android:id="@+id/circle_indicator"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/bg_circle_outline"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_subtitle">
+
+        <!-- Icon -->
+        <ImageView
+            android:id="@+id/icon_heart"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_heart_pulse"
+            android:layout_gravity="center_horizontal|top"
+            android:layout_marginTop="24dp"
+            app:tint="#4CAF50"/>
+
+        <!-- Value Text Center -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:gravity="bottom">
+            
+            <TextView
+                android:id="@+id/tv_value_large"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="97"
+                android:textColor="@color/text_primary"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="%"
+                android:textColor="@color/text_secondary"
+                android:textSize="18sp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="2dp"/>
+        </LinearLayout>
+
+        <!-- Status Text Bottom -->
+        <TextView
+            android:id="@+id/tv_status_large"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Normal"
+            android:textColor="#4CAF50"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal|bottom"
+            android:layout_marginBottom="24dp"/>
+    </FrameLayout>
+
+    <!-- Slider Label -->
+    <TextView
+        android:id="@+id/label_spo2_val"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="SpO₂ Value"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/circle_indicator" />
+    
+    <TextView
+        android:id="@+id/tv_current_val_blue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="97 %"
+        android:textColor="@color/brand_primary"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/label_spo2_val"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Value Display (Just Number) -->
+    <TextView
+        android:id="@+id/tv_val_display_ticks"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="97"
+        android:textColor="@color/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="4dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/label_spo2_val"/>
+
+    <!-- Slider -->
+    <SeekBar
+        android:id="@+id/seekbar_spo2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:max="30"
+        android:progress="27"
+        android:progressTint="#2196F3"
+        android:thumbTint="#2196F3"
+        app:layout_constraintTop_toBottomOf="@+id/tv_val_display_ticks" /> 
+        <!-- Range 70-100 -->
+
+    <!-- Scale Labels -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="0dp"
+        app:layout_constraintTop_toBottomOf="@+id/seekbar_spo2">
+        <TextView android:text="70%" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="start" android:textSize="10sp" android:textColor="#2196F3"/>
+        <TextView android:text="90%" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:textSize="10sp" android:textColor="#2196F3"/>
+        <TextView android:text="95%" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="end" android:layout_marginEnd="40dp" android:textSize="10sp" android:textColor="#2196F3"/>
+        <TextView android:text="100%" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="end" android:textSize="10sp" android:textColor="#90A4AE"/>
+    </LinearLayout>
+
+    <!-- Legend -->
+    <TextView
+        android:id="@+id/tv_ref_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reference Ranges:"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/seekbar_spo2"/> <!-- Ref to SeekBar roughly -->
+        
+    <LinearLayout
+        android:id="@+id/legend_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@+id/tv_ref_title">
+        
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+             <View android:background="@drawable/shape_circle_green" android:layout_width="10dp" android:layout_height="10dp"/>
+             <TextView android:text="95-100%: Normal" android:layout_marginStart="8dp" android:textSize="12sp" android:textColor="@color/text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+             <View android:background="@drawable/shape_circle_orange" android:layout_width="10dp" android:layout_height="10dp"/>
+             <TextView android:text="90-94%: Low (consult doctor)" android:layout_marginStart="8dp" android:textSize="12sp" android:textColor="@color/text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+             <View android:background="@drawable/shape_circle_red" android:layout_width="10dp" android:layout_height="10dp"/>
+             <TextView android:text="&lt;90%: Very low (seek medical attention)" android:layout_marginStart="8dp" android:textSize="12sp" android:textColor="@color/text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Info Box -->
+    <LinearLayout
+        android:id="@+id/info_box"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_tip_box"
+        android:padding="12dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@+id/legend_container">
+        
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_lightbulb"
+            app:tint="#FBC02D"
+            android:layout_marginEnd="8dp"/>
+            
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="If you don't have a pulse oximeter, you can skip this step and enter it later"
+            android:textColor="@color/text_note_blue"
+            android:textSize="12sp"/>
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_continue"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_button_blue"
+        android:text="Continue"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/btn_skip"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/btn_skip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Skip for now"
+        android:textColor="@color/brand_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

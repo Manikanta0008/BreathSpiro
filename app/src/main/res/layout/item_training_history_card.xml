@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:cardBackgroundColor="@color/bg_card"
+    android:layout_marginBottom="12dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Date Icon -->
+        <ImageView
+            android:id="@+id/ic_date"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_calendar_simple"
+            app:tint="@color/text_secondary"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <!-- Date Text -->
+        <TextView
+            android:id="@+id/tv_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Today, 10:30 AM"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:layout_marginStart="8dp"
+            app:layout_constraintStart_toEndOf="@+id/ic_date"
+            app:layout_constraintTop_toTopOf="@+id/ic_date"
+            app:layout_constraintBottom_toBottomOf="@+id/ic_date"/>
+
+        <!-- Score Badge -->
+        <TextView
+            android:id="@+id/tv_score"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Score: 92"
+            android:textColor="@color/brand_success"
+            android:background="@drawable/bg_pill_green_light"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <!-- Duration Icon -->
+        <ImageView
+            android:id="@+id/ic_duration"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_timer"
+            app:tint="@color/text_secondary"
+            android:layout_marginTop="16dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ic_date"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Duration"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:layout_marginStart="4dp"
+            app:layout_constraintStart_toEndOf="@+id/ic_duration"
+            app:layout_constraintTop_toTopOf="@+id/ic_duration"
+            app:layout_constraintBottom_toBottomOf="@+id/ic_duration"/>
+
+        <TextView
+            android:id="@+id/tv_duration_val"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12 min"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"
+            app:layout_constraintStart_toStartOf="@+id/ic_duration"
+            app:layout_constraintTop_toBottomOf="@+id/ic_duration"/>
+
+
+        <!-- Volume Icon -->
+        <ImageView
+            android:id="@+id/ic_vol"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_lungs"
+            app:tint="@color/text_secondary"
+            android:layout_marginStart="64dp"
+            app:layout_constraintStart_toEndOf="@+id/ic_duration"
+            app:layout_constraintTop_toTopOf="@+id/ic_duration"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Avg Vol"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:layout_marginStart="4dp"
+            app:layout_constraintStart_toEndOf="@+id/ic_vol"
+            app:layout_constraintTop_toTopOf="@+id/ic_vol"
+            app:layout_constraintBottom_toBottomOf="@+id/ic_vol"/>
+
+        <TextView
+            android:id="@+id/tv_vol_val"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1.85 L"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"
+            app:layout_constraintStart_toStartOf="@+id/ic_vol"
+            app:layout_constraintTop_toBottomOf="@+id/ic_vol"/>
+
+        <!-- Chevron -->
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_chevron_right"
+            app:tint="@color/text_secondary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_vol_val"
+            app:layout_constraintTop_toTopOf="@+id/tv_duration_val"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>
