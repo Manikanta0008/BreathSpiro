@@ -3,42 +3,49 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     
-    <!-- Splash Screen Colors -->
-    <color name="brand_dark_blue">#0D1B2A</color>
-    <color name="brand_light_blue">#4196E2</color>
-    <color name="brand_primary">#4196E2</color>
-    <color name="brand_primary_blue">#4196E2</color> <!-- Alias for light_blue/primary usage -->
-    <color name="brand_secondary">#FF5252</color> <!-- Red for secondary/stop actions -->
-    <color name="brand_accent_blue">#D0E5F9</color>
-    <color name="brand_text_dark">#1A2B3C</color>
-    <color name="brand_text_secondary">#707070</color>
-    <color name="brand_text_footer">#A0A0A0</color>
+    <!-- Mirror Website Theme (Modern Dark/Blue) -->
+    <color name="bg_dark_navy">#0F172A</color>
+    <color name="bg_card_dark">#1E293B</color>
+    <color name="accent_blue">#60A5FA</color>
+    <color name="text_dim">#94A3B8</color>
+    <color name="stop_red">#F43F5E</color>
+    <color name="stop_red_bg">#331C24</color>
 
-    <!-- How It Works Colors -->
-    <color name="step_inhale_blue">#4A90E2</color>
-    <color name="step_hold_green">#2ECC71</color>
-    <color name="step_exhale_orange">#F5A623</color>
-    <color name="bg_tip_blue">#E3F2FD</color>
+    <!-- Original Clinical Palette (Keep for fallback/legacy) -->
+    <color name="brand_primary">#E53935</color>
+    <color name="brand_primary_blue">#1976D2</color>
+    <color name="brand_light_blue">#BBDEFB</color>
+    <color name="brand_secondary">#FF5252</color>
+    <color name="brand_dark_blue">#111827</color>
 
-    <!-- SEMANTIC COLORS (Use these in Layouts) -->
-    <color name="bg_screen">#F5F5F5</color>
+    <!-- Semantic Colors -->
+    <color name="bg_screen">#F8FAFC</color> <!-- Light grey/blue for light mode -->
     <color name="bg_card">#FFFFFF</color>
     <color name="text_primary">#1A2B3C</color>
-    <color name="text_secondary">#707070</color>
-    <color name="icon_tint">#1A2B3C</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="brand_text_secondary">#757575</color>
+    <color name="brand_text_dark">#1A2B3C</color>
+    <color name="brand_accent_blue">#60A5FA</color>
+    <color name="brand_purple">#6366F1</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="text_note_blue">#1976D2</color>
     <color name="bg_note_blue">#E3F2FD</color>
-    <color name="text_note_blue">#1565C0</color>
-    <color name="divider">#E0E0E0</color>
-    
     <color name="bg_tint_green">#E8F5E9</color>
     <color name="bg_tint_blue">#E3F2FD</color>
     <color name="bg_tint_amber">#FFF8E1</color>
     <color name="bg_tint_purple">#F3E5F5</color>
     <color name="bg_tint_red">#FFEBEE</color>
+    <color name="bg_tint_orange">#FFF3E0</color>
+    <color name="icon_tint">#1A2B3C</color>
 
-    <color name="brand_success">#4CAF50</color>
-    <color name="brand_warning">#FFA000</color>
-    <color name="brand_error">#D32F2F</color>
-    <color name="brand_purple">#7B1FA2</color>
+    <!-- Breath Phase Colors (Matching Website) -->
+    <color name="step_inhale_blue">#3B82F6</color>
+    <color name="step_hold_green">#10B981</color>
+    <color name="step_exhale_orange">#F59E0B</color>
+
+    <!-- Status Colors -->
+    <color name="brand_success">#22C55E</color>
+    <color name="brand_warning">#F59E0B</color>
+    <color name="brand_error">#EF4444</color>
 
 </resources>

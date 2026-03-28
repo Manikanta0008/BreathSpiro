@@ -44,9 +44,20 @@ public class MuscleStrengthActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_muscle_strength);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content), (v, insets) -> {
+        View mainView = findViewById(R.id.main);
+        int initialPaddingTop = mainView.getPaddingTop();
+        int initialPaddingBottom = mainView.getPaddingBottom();
+        int initialPaddingLeft = mainView.getPaddingLeft();
+        int initialPaddingRight = mainView.getPaddingRight();
+
+        ViewCompat.setOnApplyWindowInsetsListener(mainView, (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            v.setPadding(
+                initialPaddingLeft + systemBars.left,
+                initialPaddingTop + systemBars.top,
+                initialPaddingRight + systemBars.right,
+                initialPaddingBottom + systemBars.bottom
+            );
             return insets;
         });
 
@@ -171,6 +182,47 @@ public class MuscleStrengthActivity extends AppCompatActivity {
     }
 
     private void completeSetup() {
+        // Save to Room Database
+        try {
+            com.simats.lungsapp.data.AppDatabase db = com.simats.lungsapp.data.AppDatabase.getInstance(this);
+            com.simats.lungsapp.data.UserProfileEntity profile = db.userProfileDao().getProfile();
+
+            String level = "";
+            String title = "";
+            float mip = 0;
+            float mep = 0;
+
+            if (isSimpleMode && selectedPosition >= 0 && selectedPosition < strengthItems.size()) {
+                StrengthItem item = strengthItems.get(selectedPosition);
+                level = item.level;
+                title = item.title;
+            } else if (!isSimpleMode) {
+                String mipStr = etMip.getText().toString().trim();
+                String mepStr = etMep.getText().toString().trim();
+                if (!mipStr.isEmpty()) mip = Float.parseFloat(mipStr);
+                if (!mepStr.isEmpty()) mep = Float.parseFloat(mepStr);
+                level = "Advanced";
+                title = "MIP/MEP";
+            }
+
+            if (profile == null) {
+                profile = new com.simats.lungsapp.data.UserProfileEntity();
+                profile.muscleStrengthLevel = level;
+                profile.muscleStrengthTitle = title;
+                profile.mipValue = mip;
+                profile.mepValue = mep;
+                profile.createdAt = System.currentTimeMillis();
+                profile.updatedAt = System.currentTimeMillis();
+                db.userProfileDao().insertOrUpdate(profile);
+            } else {
+                db.userProfileDao().updateMuscleStrength(profile.id, level, title, mip, mep, System.currentTimeMillis());
+            }
+            android.util.Log.d("ROOM", "Muscle strength saved: " + level + " " + title);
+            // Data saved locally
+        } catch (Exception e) {
+            android.util.Log.e("ROOM", "Error saving muscle strength: " + e.getMessage());
+        }
+
         // Navigate to Main Dashboard
         Intent intent = new Intent(MuscleStrengthActivity.this, MainActivity.class);
         intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);

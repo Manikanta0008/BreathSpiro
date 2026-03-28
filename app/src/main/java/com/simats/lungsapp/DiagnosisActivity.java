@@ -4,6 +4,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
+import android.content.Intent;
 import android.widget.ImageButton;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
@@ -29,9 +30,21 @@ public class DiagnosisActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_diagnosis);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content), (v, insets) -> {
+        // Fix: Use a more resilient inset listener that ADDs padding instead of overwriting it
+        View mainView = findViewById(R.id.main);
+        int initialPaddingTop = mainView.getPaddingTop();
+        int initialPaddingBottom = mainView.getPaddingBottom();
+        int initialPaddingLeft = mainView.getPaddingLeft();
+        int initialPaddingRight = mainView.getPaddingRight();
+
+        ViewCompat.setOnApplyWindowInsetsListener(mainView, (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            v.setPadding(
+                initialPaddingLeft + systemBars.left,
+                initialPaddingTop + systemBars.top,
+                initialPaddingRight + systemBars.right,
+                initialPaddingBottom + systemBars.bottom
+            );
             return insets;
         });
 
@@ -41,7 +54,6 @@ public class DiagnosisActivity extends AppCompatActivity {
         TextView btnContinue = findViewById(R.id.btn_continue);
         // Populate Data
         setupConditions();
-        loadDiagnosisData(); // Load saved selection
         renderList();
 
         // Listeners
@@ -102,9 +114,27 @@ public class DiagnosisActivity extends AppCompatActivity {
     private void saveDiagnosisData() {
         if (selectedPosition != -1 && selectedPosition < conditions.size()) {
             String selectedCondition = conditions.get(selectedPosition).title;
-            android.content.SharedPreferences prefs = getSharedPreferences("UserPrefs", MODE_PRIVATE);
-            android.content.SharedPreferences.Editor editor = prefs.edit();
-            editor.putString("USER_CONDITION", selectedCondition);
+
+            // Save to Room Database
+            try {
+                com.simats.lungsapp.data.AppDatabase db = com.simats.lungsapp.data.AppDatabase.getInstance(this);
+                com.simats.lungsapp.data.UserProfileEntity profile = db.userProfileDao().getProfile();
+
+                if (profile == null) {
+                    profile = new com.simats.lungsapp.data.UserProfileEntity();
+                    profile.condition = selectedCondition;
+                    profile.createdAt = System.currentTimeMillis();
+                    profile.updatedAt = System.currentTimeMillis();
+                    db.userProfileDao().insertOrUpdate(profile);
+                } else {
+                    db.userProfileDao().updateCondition(profile.id, selectedCondition, System.currentTimeMillis());
+                }
+
+                android.util.Log.d("ROOM", "Condition saved: " + selectedCondition);
+                // Data saved locally
+            } catch (Exception e) {
+                android.util.Log.e("ROOM", "Error saving condition: " + e.getMessage());
+            }
         }
     }
 

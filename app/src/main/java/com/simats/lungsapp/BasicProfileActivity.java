@@ -1,5 +1,6 @@
 package com.simats.lungsapp;
 
+import android.view.View;
 import android.content.Intent;
 import android.os.Bundle;
 import android.text.TextUtils;
@@ -27,9 +28,21 @@ public class BasicProfileActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_basic_profile);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content), (v, insets) -> {
+        // Fix: Use a more resilient inset listener that ADDs padding instead of overwriting it
+        View mainView = findViewById(R.id.main);
+        int initialPaddingTop = mainView.getPaddingTop();
+        int initialPaddingBottom = mainView.getPaddingBottom();
+        int initialPaddingLeft = mainView.getPaddingLeft();
+        int initialPaddingRight = mainView.getPaddingRight();
+
+        ViewCompat.setOnApplyWindowInsetsListener(mainView, (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            v.setPadding(
+                initialPaddingLeft + systemBars.left,
+                initialPaddingTop + systemBars.top,
+                initialPaddingRight + systemBars.right,
+                initialPaddingBottom + systemBars.bottom
+            );
             return insets;
         });
 
@@ -64,14 +77,40 @@ public class BasicProfileActivity extends AppCompatActivity {
     }
 
     private void saveUserData() {
-        // Simple SharedPreferences save for now (or call UserPrefsManager later)
-        android.content.SharedPreferences prefs = getSharedPreferences("UserPrefs", MODE_PRIVATE);
-        android.content.SharedPreferences.Editor editor = prefs.edit();
-        editor.putString("USER_AGE", etAge.getText().toString().trim());
-        editor.putString("USER_GENDER", spinnerGender.getSelectedItem().toString());
-        editor.putString("USER_HEIGHT", etHeight.getText().toString().trim());
-        editor.putString("USER_WEIGHT", etWeight.getText().toString().trim());
-        editor.apply();
+        String ageStr = etAge.getText().toString().trim();
+        String genderStr = spinnerGender.getSelectedItem().toString();
+        String heightStr = etHeight.getText().toString().trim();
+        String weightStr = etWeight.getText().toString().trim();
+
+        // Save to Room Database
+        try {
+            int age = Integer.parseInt(ageStr);
+            float height = Float.parseFloat(heightStr);
+            float weight = Float.parseFloat(weightStr);
+
+            com.simats.lungsapp.data.AppDatabase db = com.simats.lungsapp.data.AppDatabase.getInstance(this);
+            com.simats.lungsapp.data.UserProfileEntity profile = db.userProfileDao().getProfile();
+
+            if (profile == null) {
+                // First time — create new profile
+                profile = new com.simats.lungsapp.data.UserProfileEntity();
+                profile.age = age;
+                profile.gender = genderStr;
+                profile.height = height;
+                profile.weight = weight;
+                profile.createdAt = System.currentTimeMillis();
+                profile.updatedAt = System.currentTimeMillis();
+                db.userProfileDao().insertOrUpdate(profile);
+            } else {
+                // Update existing profile
+                db.userProfileDao().updateBasicProfile(profile.id, age, genderStr, height, weight, System.currentTimeMillis());
+            }
+
+            android.util.Log.d("ROOM", "Profile saved: age=" + age + " gender=" + genderStr);
+            // Data saved locally
+        } catch (Exception e) {
+            android.util.Log.e("ROOM", "Error saving profile: " + e.getMessage());
+        }
     }
 
     private void loadUserData() {

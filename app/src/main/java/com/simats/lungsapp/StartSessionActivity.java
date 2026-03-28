@@ -20,13 +20,32 @@ public class StartSessionActivity extends AppCompatActivity {
     private CheckedTextView checkSeated, checkRelaxed, checkReady;
     private AppCompatButton btnBegin;
     private TextView tvHint;
+    private TextView tvDuration, tvTarget, tvCycles;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         
         try {
+            EdgeToEdge.enable(this);
             setContentView(R.layout.activity_start_session);
+
+            View mainView = findViewById(R.id.main);
+            int initialPaddingTop = mainView.getPaddingTop();
+            int initialPaddingBottom = mainView.getPaddingBottom();
+            int initialPaddingLeft = mainView.getPaddingLeft();
+            int initialPaddingRight = mainView.getPaddingRight();
+
+            ViewCompat.setOnApplyWindowInsetsListener(mainView, (v, insets) -> {
+                Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+                v.setPadding(
+                    initialPaddingLeft + systemBars.left,
+                    initialPaddingTop + systemBars.top,
+                    initialPaddingRight + systemBars.right,
+                    initialPaddingBottom + systemBars.bottom
+                );
+                return insets;
+            });
 
             // Initialize Views
             ImageView btnBack = findViewById(R.id.btn_back);
@@ -37,6 +56,10 @@ public class StartSessionActivity extends AppCompatActivity {
             tvHint = findViewById(R.id.tv_hint);
             View btnSettings = findViewById(R.id.btn_settings);
 
+            tvDuration = findViewById(R.id.tv_start_duration);
+            tvTarget = findViewById(R.id.tv_start_target);
+            tvCycles = findViewById(R.id.tv_start_cycles);
+
             if (btnSettings != null) {
                 btnSettings.setOnClickListener(v -> {
                     Intent intent = new Intent(StartSessionActivity.this, TrainingSettingsActivity.class);
@@ -44,7 +67,7 @@ public class StartSessionActivity extends AppCompatActivity {
                 });
             }
 
-            // View Guide Button - Routes to Info Page (Cycles/Ripples)
+            // View Guide Button
             View btnViewGuide = findViewById(R.id.btn_view_guide);
             if (btnViewGuide != null) {
                 btnViewGuide.setOnClickListener(v -> {
@@ -68,13 +91,12 @@ public class StartSessionActivity extends AppCompatActivity {
             if (checkRelaxed != null) checkRelaxed.setOnClickListener(checkListener);
             if (checkReady != null) checkReady.setOnClickListener(checkListener);
 
-            // Start Button Listener
+            // Start Button Listener - Goes to TrainingActivity (the cycles page)
             if (btnBegin != null) {
                 btnBegin.setOnClickListener(v -> {
-                    Toast.makeText(this, "Starting Session...", Toast.LENGTH_SHORT).show();
-                    // Go to Interactive Page (Ring/Quick Session)
-                    Intent intent = new Intent(StartSessionActivity.this, GuidedBreathingInteractiveActivity.class);
+                    Intent intent = new Intent(StartSessionActivity.this, TrainingActivity.class);
                     startActivity(intent);
+                    finish(); // Usually we don't want to come back to the checklist
                 });
             }
             
@@ -84,7 +106,6 @@ public class StartSessionActivity extends AppCompatActivity {
         } catch (Exception e) {
             e.printStackTrace();
             Toast.makeText(this, "Error in StartSession: " + e.getMessage(), Toast.LENGTH_LONG).show();
-            // Optional: finish() here if you want to close it safely, but keeping it open might show partial UI
         }
     }
 
@@ -92,9 +113,30 @@ public class StartSessionActivity extends AppCompatActivity {
         boolean allChecked = checkSeated.isChecked() && checkRelaxed.isChecked() && checkReady.isChecked();
         
         btnBegin.setEnabled(allChecked);
-        // Change appearance to show disabled state visually if needed, though enabled=false usually handles it.
-        // Keeping alpha change for clarity.
         btnBegin.setAlpha(allChecked ? 1.0f : 0.5f);
         tvHint.setVisibility(allChecked ? View.GONE : View.VISIBLE);
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        loadSessionData();
+    }
+
+    private void loadSessionData() {
+        android.content.SharedPreferences trainPrefs = getSharedPreferences(
+                TrainingSettingsActivity.PREFS_NAME, MODE_PRIVATE);
+
+        int totalCycles = trainPrefs.getInt(TrainingSettingsActivity.KEY_BREATHS,
+                TrainingSettingsActivity.DEFAULT_BREATHS);
+        int targetVolume = trainPrefs.getInt(TrainingSettingsActivity.KEY_TARGET_VOLUME,
+                TrainingSettingsActivity.DEFAULT_VOLUME);
+
+        // rough time estimate
+        int totalMin = Math.max(1, (totalCycles * 16) / 60);
+
+        if (tvDuration != null) tvDuration.setText(totalMin + " min");
+        if (tvTarget != null) tvTarget.setText(targetVolume + " ml");
+        if (tvCycles != null) tvCycles.setText(String.valueOf(totalCycles));
     }
 }

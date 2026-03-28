@@ -1,0 +1,364 @@
+﻿
+> 03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: FATAL 
+EXCEPTION: main
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 
+Process: 
+com.simats.lungsapp, 
+PID: 18697
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: java.la
+ng.IllegalStateExceptio
+n: Room cannot verify 
+the data integrity. 
+Looks like you've 
+changed schema but 
+forgot to update the 
+version number. You 
+can simply fix this by 
+increasing the version 
+number. Expected 
+identity hash: 7eb3987c
+0185f058b42c780c5e7d14e
+6, found: 2e5db6adceb0f
+429db1b89d27bd9c76a
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roidx.room.RoomOpenHelp
+er.checkIdentity(RoomOp
+enHelper.kt:146)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roidx.room.RoomOpenHelp
+er.onOpen(RoomOpenHelpe
+r.kt:127)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roidx.sqlite.db.framewo
+rk.FrameworkSQLiteOpenH
+elper$OpenHelper.onOpen
+(FrameworkSQLiteOpenHel
+per.kt:287)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roid.database.sqlite.SQ
+LiteOpenHelper.getDatab
+aseLocked(SQLiteOpenHel
+per.java:448)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roid.database.sqlite.SQ
+LiteOpenHelper.getWrita
+bleDatabase(SQLiteOpenH
+elper.java:336)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roidx.sqlite.db.framewo
+rk.FrameworkSQLiteOpenH
+elper$OpenHelper.getWri
+tableOrReadableDatabase
+(FrameworkSQLiteOpenHel
+per.kt:232)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roidx.sqlite.db.framewo
+rk.FrameworkSQLiteOpenH
+elper$OpenHelper.innerG
+etDatabase(FrameworkSQL
+iteOpenHelper.kt:190)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roidx.sqlite.db.framewo
+rk.FrameworkSQLiteOpenH
+elper$OpenHelper.getSup
+portDatabase(FrameworkS
+QLiteOpenHelper.kt:151)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roidx.sqlite.db.framewo
+rk.FrameworkSQLiteOpenH
+elper.getWritableDataba
+se(FrameworkSQLiteOpenH
+elper.kt:104)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roidx.room.RoomDatabase
+.inTransaction(RoomData
+base.kt:632)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roidx.room.RoomDatabase
+.assertNotSuspendingTra
+nsaction(RoomDatabase.k
+t:451)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at com
+.simats.lungsapp.data.U
+serProfileDao_Impl.getP
+rofile(UserProfileDao_I
+mpl.java:436)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at com
+.simats.lungsapp.Regist
+erActivity.attemptRegis
+ter(RegisterActivity.ja
+va:79)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at com
+.simats.lungsapp.Regist
+erActivity.lambda$onCre
+ate$1$com-simats-lungsa
+pp-RegisterActivity(Reg
+isterActivity.java:48)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at com
+.simats.lungsapp.Regist
+erActivity$$ExternalSyn
+theticLambda1.onClick(D
+8$$SyntheticClass:0)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roid.view.View.performC
+lick(View.java:8177)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roid.view.View.performC
+lickInternal(View.java:
+8143)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roid.view.View.-$$Nest$
+mperformClickInternal(U
+nknown Source:0)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roid.view.View$PerformC
+lick.run(View.java:3230
+5)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roid.os.Handler.handleC
+allback(Handler.java:10
+27)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roid.os.Handler.dispatc
+hMessage(Handler.java:1
+08)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roid.os.Looper.loopOnce
+(Looper.java:298)
+  03-15 10:21:42.417 
+18697 18697 E 
+AndroidRuntime: 	at and
+roid.os.Looper.loop(Loo
+per.java:408)
+> 03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: FATAL 
+EXCEPTION: main
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 
+Process: 
+com.simats.lungsapp, 
+PID: 19235
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: java.la
+ng.IllegalStateExceptio
+n: Room cannot verify 
+the data integrity. 
+Looks like you've 
+changed schema but 
+forgot to update the 
+version number. You 
+can simply fix this by 
+increasing the version 
+number. Expected 
+identity hash: 7eb3987c
+0185f058b42c780c5e7d14e
+6, found: 2e5db6adceb0f
+429db1b89d27bd9c76a
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roidx.room.RoomOpenHelp
+er.checkIdentity(RoomOp
+enHelper.kt:146)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roidx.room.RoomOpenHelp
+er.onOpen(RoomOpenHelpe
+r.kt:127)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roidx.sqlite.db.framewo
+rk.FrameworkSQLiteOpenH
+elper$OpenHelper.onOpen
+(FrameworkSQLiteOpenHel
+per.kt:287)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roid.database.sqlite.SQ
+LiteOpenHelper.getDatab
+aseLocked(SQLiteOpenHel
+per.java:448)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roid.database.sqlite.SQ
+LiteOpenHelper.getWrita
+bleDatabase(SQLiteOpenH
+elper.java:336)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roidx.sqlite.db.framewo
+rk.FrameworkSQLiteOpenH
+elper$OpenHelper.getWri
+tableOrReadableDatabase
+(FrameworkSQLiteOpenHel
+per.kt:232)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roidx.sqlite.db.framewo
+rk.FrameworkSQLiteOpenH
+elper$OpenHelper.innerG
+etDatabase(FrameworkSQL
+iteOpenHelper.kt:190)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roidx.sqlite.db.framewo
+rk.FrameworkSQLiteOpenH
+elper$OpenHelper.getSup
+portDatabase(FrameworkS
+QLiteOpenHelper.kt:151)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roidx.sqlite.db.framewo
+rk.FrameworkSQLiteOpenH
+elper.getWritableDataba
+se(FrameworkSQLiteOpenH
+elper.kt:104)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roidx.room.RoomDatabase
+.inTransaction(RoomData
+base.kt:632)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roidx.room.RoomDatabase
+.assertNotSuspendingTra
+nsaction(RoomDatabase.k
+t:451)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at com
+.simats.lungsapp.data.U
+serProfileDao_Impl.find
+ByUsername(UserProfileD
+ao_Impl.java:544)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at com
+.simats.lungsapp.LoginA
+ctivity.attemptLogin(Lo
+ginActivity.java:69)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at com
+.simats.lungsapp.LoginA
+ctivity.lambda$onCreate
+$1$com-simats-lungsapp-
+LoginActivity(LoginActi
+vity.java:47)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at com
+.simats.lungsapp.LoginA
+ctivity$$ExternalSynthe
+ticLambda1.onClick(D8$$
+SyntheticClass:0)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roid.view.View.performC
+lick(View.java:8177)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roid.view.View.performC
+lickInternal(View.java:
+8143)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roid.view.View.-$$Nest$
+mperformClickInternal(U
+nknown Source:0)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roid.view.View$PerformC
+lick.run(View.java:3230
+5)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roid.os.Handler.handleC
+allback(Handler.java:10
+27)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roid.os.Handler.dispatc
+hMessage(Handler.java:1
+08)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roid.os.Looper.loopOnce
+(Looper.java:298)
+  03-15 10:21:51.814 
+19235 19235 E 
+AndroidRuntime: 	at and
+roid.os.Looper.loop(Loo
+per.java:408)
+
+

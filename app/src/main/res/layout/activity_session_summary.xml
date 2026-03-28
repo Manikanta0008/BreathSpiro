@@ -2,6 +2,7 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_summary_layout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/bg_screen">
@@ -14,8 +15,6 @@
         android:background="@color/bg_card"
         android:padding="24dp"
         android:elevation="2dp"
-        android:layout_marginTop="24dp"
-        android:fitsSystemWindows="true"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
@@ -84,6 +83,7 @@
                         app:layout_constraintTop_toTopOf="parent"/>
 
                     <TextView
+                        android:id="@+id/tv_score_label"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="EXCELLENT"
@@ -112,6 +112,7 @@
                         app:layout_constraintTop_toBottomOf="@id/lbl_score"/>
 
                     <TextView
+                        android:id="@+id/tv_score_percent"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="92%"
@@ -124,6 +125,7 @@
                         app:layout_constraintBottom_toBottomOf="@id/progress_score"/>
 
                     <TextView
+                        android:id="@+id/tv_score_title"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:text="Great consistency!"
@@ -135,6 +137,7 @@
                         app:layout_constraintTop_toTopOf="@id/progress_score"/>
 
                     <TextView
+                        android:id="@+id/tv_score_desc"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:text="You maintained steady breathing throughout 90% of the session."
@@ -185,15 +188,11 @@
                                 android:gravity="center">
                                 <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_wind_stream" app:tint="@color/brand_primary"/>
                             </LinearLayout>
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Volume" android:layout_marginStart="8dp" android:textColor="@color/text_secondary"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Inhale Acc" android:layout_marginStart="8dp" android:textColor="@color/text_secondary"/>
                         </LinearLayout>
 
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.85 L" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="12dp"/>
+                        <TextView android:id="@+id/tv_volume" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- %" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="12dp"/>
                         
-                         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="4dp">
-                            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_trend_up" app:tint="@color/brand_success"/>
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+5%" android:textSize="12sp" android:textColor="@color/brand_success" android:layout_marginStart="4dp"/>
-                         </LinearLayout>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
@@ -227,8 +226,8 @@
                             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cycles" android:layout_marginStart="8dp" android:textColor="@color/text_secondary"/>
                         </LinearLayout>
 
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10/10" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="12dp"/>
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Completed" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
+                        <TextView android:id="@+id/tv_cycles" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10/10" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="12dp"/>
+                        <TextView android:id="@+id/tv_cycles_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Completed" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
             </LinearLayout>
@@ -269,8 +268,8 @@
                             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Duration" android:layout_marginStart="8dp" android:textColor="@color/text_secondary"/>
                         </LinearLayout>
 
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12:30" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="12dp"/>
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Minutes" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
+                        <TextView android:id="@+id/tv_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12:30" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="12dp"/>
+                        <TextView android:id="@+id/tv_duration_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Minutes" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
@@ -301,15 +300,64 @@
                                 android:gravity="center">
                                 <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_chart_flow" app:tint="@color/brand_error"/>
                             </LinearLayout>
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Flow" android:layout_marginStart="8dp" android:textColor="@color/text_secondary"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Exhale Acc" android:layout_marginStart="8dp" android:textColor="@color/text_secondary"/>
                         </LinearLayout>
 
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Good" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="12dp"/>
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Steady" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
+                        <TextView android:id="@+id/tv_breaths" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- %" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="12dp"/>
+                        <TextView android:id="@+id/tv_breaths_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Exhale Quality" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
             </LinearLayout>
+            
+            <!-- Clinical Journal / Notes Section -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="24dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/bg_card">
+                
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+                    
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Clinical Journal"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_primary"/>
+                        
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="How did you feel during this session? Any symptoms or remarks for your doctor?"
+                        android:textSize="12sp"
+                        android:textColor="@color/text_secondary"
+                        android:layout_marginTop="4dp"/>
+                        
+                    <EditText
+                        android:id="@+id/et_session_notes"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minLines="3"
+                        android:gravity="top"
+                        android:hint="Type your notes here..."
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_secondary"
+                        android:background="@drawable/bg_pill_green_light"
+                        android:padding="16dp"
+                        android:layout_marginTop="16dp"
+                        android:textSize="14sp"
+                        android:inputType="textMultiLine"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
 
         </LinearLayout>
     </ScrollView>

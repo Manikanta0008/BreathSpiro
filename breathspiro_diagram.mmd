@@ -1,0 +1,80 @@
+flowchart TD
+    %% Styling
+    classDef titleStyle fill:none,stroke:none,font-size:28px,font-weight:bold,color:#1e293b;
+    classDef subTitleStyle fill:none,stroke:none,font-size:16px,color:#3b82f6;
+    classDef appNode fill:#f8fafc,stroke:#94a3b8,stroke-width:1px,color:#334155;
+    classDef blueBox fill:#2563eb,stroke:#1d4ed8,stroke-width:2px,color:#ffffff,font-weight:bold,font-size:16px;
+    classDef actionBox fill:#ffffff,stroke:#cbd5e1,stroke-width:1px,color:#475569;
+    classDef humanNode fill:none,stroke:none,font-size:18px,font-weight:bold,color:#0f172a;
+    classDef loopFill fill:#f0f9ff,stroke:#60a5fa,stroke-width:2px,stroke-dasharray: 5 5;
+
+    %% Header
+    Title["BREATHSPIRO ARCHITECTURE"]:::titleStyle
+    Subtitle["Web & Mobile Platform for Pulmonary Rehabilitation and Clinical Monitoring"]:::subTitleStyle
+    Title --- Subtitle
+    Subtitle ~~~ LayoutGrid
+
+    %% Layout Structure
+    subgraph LayoutGrid [" "]
+        direction LR
+        
+        %% LEFT COLUMN: APPLICATION INPUTS
+        subgraph ColLeft ["Application Inputs"]
+            direction TB
+            App1[<b>Mobile App</b>]:::appNode
+            App1 --> Onboard[Health Profile & Diagnosis]:::actionBox
+            App1 --> Vitals[Vitals Log (SpO2, Rate)]:::actionBox
+            App1 --> Baseline[Clinical Baseline Input]:::actionBox
+            
+            App2[<b>Web Portal</b>]:::appNode
+            App2 --> Home[Patient Dashboard]:::actionBox
+            App2 --> Therapy[Guided Breathing Module]:::actionBox
+        end
+
+        %% CENTER COLUMN: USER AND PROCESSING
+        subgraph ColCenter ["Processing & User"]
+            direction TB
+            Patient("👤<br><b>Patient</b>"):::humanNode
+            
+            Act1[Daily Performance]:::actionBox
+            Act2[Training Sessions]:::actionBox
+            Act3[View Progress]:::actionBox
+            
+            Patient --> Act1
+            Patient --> Act2
+            Patient --> Act3
+            
+            Core("<b>DJANGO PROCESSING CORE</b><br><br>• Real-time Data Sync<br>• Breathing Analytics Model<br>• Progress Trend Tracking<br>• PDF Report Generation"):::blueBox
+            
+            Act1 & Act2 & Act3 ==> Core
+        end
+
+        %% RIGHT COLUMN: CLINICAL OUTPUT
+        subgraph ColRight ["Clinical Output"]
+            direction TB
+            Clinician("🩺<br><b>Clinician / Care Team</b>"):::humanNode
+            
+            Out1[Patient Performance Review]:::actionBox
+            Out2[Therapy Validation]:::actionBox
+            Out3[Export & Collaboration]:::actionBox
+            
+            Clinician --- Out1
+            Clinician --- Out2
+            Clinician --- Out3
+        end
+    end
+    
+    %% Forward Data Flows
+    Onboard & Vitals & Baseline ==> Core
+    Home & Therapy ==> Core
+    
+    Core == "Data Ready" ==> Out1
+    
+    %% Feedback Loops (Light Blue dashed lines)
+    ColRight -. "<b>Modify Therapy Plan</b>" .-> Patient
+    Core -. "<b>Explain Analytics (Dashboard)</b>" .-> Patient
+    
+    style LayoutGrid fill:none,stroke:none;
+    style ColLeft fill:#f1f5f9,stroke:#cbd5e1,stroke-width:1px;
+    style ColCenter fill:none,stroke:none;
+    style ColRight fill:#f0fdf4,stroke:#86efac,stroke-width:1px;

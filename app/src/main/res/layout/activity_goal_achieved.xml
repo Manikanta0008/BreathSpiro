@@ -17,7 +17,8 @@
         android:layout_marginStart="24dp"
         android:layout_marginTop="16dp"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"/>
+        app:layout_constraintTop_toTopOf="parent"
+        android:visibility="gone"/>
 
     <!-- Trophy Section (Single Vector) -->
     <ImageView
@@ -82,7 +83,7 @@
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp">
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/brand_primary"/>
+                <TextView android:id="@+id/tv_stat_cycles" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/brand_primary"/>
                 <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cycles" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
             </LinearLayout>
         </androidx.cardview.widget.CardView>
@@ -101,8 +102,8 @@
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp">
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.8L" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/brand_success"/>
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Avg Vol" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
+                <TextView android:id="@+id/tv_stat_volume" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0L" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/brand_success"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Est Vol" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 
@@ -119,7 +120,7 @@
                 android:orientation="vertical"
                 android:gravity="center"
                 android:padding="16dp">
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12m" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/brand_warning"/>
+                <TextView android:id="@+id/tv_stat_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0m" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/brand_warning"/>
                 <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Time" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
             </LinearLayout>
         </androidx.cardview.widget.CardView>

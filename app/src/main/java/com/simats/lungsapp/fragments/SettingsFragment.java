@@ -13,6 +13,8 @@ import androidx.appcompat.widget.SwitchCompat;
 import androidx.fragment.app.Fragment;
 
 import com.simats.lungsapp.R;
+import com.simats.lungsapp.utils.NotificationHelper;
+import com.simats.lungsapp.utils.SoundEffectManager;
 
 public class SettingsFragment extends Fragment {
 
@@ -25,7 +27,6 @@ public class SettingsFragment extends Fragment {
         View btnBack = view.findViewById(R.id.btn_back);
         if (btnBack != null) {
             btnBack.setOnClickListener(v -> {
-                // Navigate back to HomeFragment via BottomNav
                 if (getActivity() instanceof com.simats.lungsapp.MainActivity) {
                     com.google.android.material.bottomnavigation.BottomNavigationView bottomNav = getActivity().findViewById(R.id.bottom_navigation);
                     if (bottomNav != null) {
@@ -35,47 +36,94 @@ public class SettingsFragment extends Fragment {
             });
         }
 
-        // Dark Mode Logic (Persistent)
+        // ==================== NOTIFICATIONS ====================
+        SwitchCompat switchNotifications = view.findViewById(R.id.switch_notifications);
+        if (switchNotifications != null) {
+            // Load saved state
+            switchNotifications.setChecked(NotificationHelper.isEnabled(requireContext()));
+
+            switchNotifications.setOnCheckedChangeListener((buttonView, isChecked) -> {
+                if (isChecked) {
+                    NotificationHelper.scheduleDailyReminder(requireContext());
+                    Toast.makeText(getActivity(), "Daily reminders enabled (9:00 AM)", Toast.LENGTH_SHORT).show();
+                } else {
+                    NotificationHelper.cancelReminder(requireContext());
+                    Toast.makeText(getActivity(), "Reminders disabled", Toast.LENGTH_SHORT).show();
+                }
+            });
+        }
+
+        // ==================== SOUND EFFECTS ====================
+        SwitchCompat switchSound = view.findViewById(R.id.switch_sound);
+        if (switchSound != null) {
+            // Load saved state
+            switchSound.setChecked(SoundEffectManager.isEnabled(requireContext()));
+
+            switchSound.setOnCheckedChangeListener((buttonView, isChecked) -> {
+                SoundEffectManager.savePreference(requireContext(), isChecked);
+                if (isChecked) {
+                    Toast.makeText(getActivity(), "Sound effects enabled", Toast.LENGTH_SHORT).show();
+                } else {
+                    Toast.makeText(getActivity(), "Sound effects disabled", Toast.LENGTH_SHORT).show();
+                }
+            });
+        }
+
+        // ==================== DARK MODE ====================
         SwitchCompat switchDarkMode = view.findViewById(R.id.switch_dark_mode);
         if (switchDarkMode != null) {
-            // Load state from Prefs to be sure (or system state)
             android.content.SharedPreferences prefs = requireActivity().getSharedPreferences("app_prefs", android.content.Context.MODE_PRIVATE);
-            boolean isDark = prefs.getBoolean("dark_mode", false);
+            boolean isDarkMode = prefs.getBoolean("is_dark_mode", false);
             
-            // Sync switch with current state (System might override prefs if first run?)
-            // Priority: Prefs -> System
-            int currentNightMode = getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK;
-            boolean systemIsDark = (currentNightMode == android.content.res.Configuration.UI_MODE_NIGHT_YES);
-            
-            // If pref is not set (first run), maybe use system? Or default false.
-            if (!prefs.contains("dark_mode")) {
-                 isDark = systemIsDark;
-            }
-            switchDarkMode.setChecked(isDark);
+            switchDarkMode.setChecked(isDarkMode);
+            switchDarkMode.setEnabled(true);
 
             switchDarkMode.setOnCheckedChangeListener((buttonView, isChecked) -> {
-                // Save Preference
-                prefs.edit().putBoolean("dark_mode", isChecked).apply();
+                prefs.edit().putBoolean("is_dark_mode", isChecked).apply();
                 
-                // Apply Theme
                 if (isChecked) {
                     AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_YES);
                 } else {
                     AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
                 }
+                
+                Toast.makeText(getActivity(), "Theme changed", Toast.LENGTH_SHORT).show();
             });
         }
 
-        // Logout (Exit App) logic
+        // ==================== LOGOUT ====================
         View btnLogout = view.findViewById(R.id.btn_logout);
         if (btnLogout != null) {
             btnLogout.setOnClickListener(v -> {
-                 android.content.Intent intent = new android.content.Intent(getActivity(), com.simats.lungsapp.ExitConfirmationActivity.class);
-                 startActivity(intent);
+                new android.app.AlertDialog.Builder(requireContext())
+                    .setTitle("Logout")
+                    .setMessage("Are you sure you want to logout?")
+                    .setPositiveButton("Logout", (dialog, which) -> {
+                        android.content.SharedPreferences loginPrefs = requireActivity().getSharedPreferences("app_prefs", android.content.Context.MODE_PRIVATE);
+                        // Reset login, dark mode AND remember_me
+                        loginPrefs.edit()
+                            .putBoolean("is_logged_in", false)
+                            .putBoolean("is_dark_mode", false)
+                            .putBoolean("remember_me", false)
+                            .putString("username", null)
+                            .apply();
+                        
+                        // Force light mode on logout
+                        AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
+                        
+                        Toast.makeText(getActivity(), "Logged out successfully", Toast.LENGTH_SHORT).show();
+                        
+                        android.content.Intent intent = new android.content.Intent(getActivity(), com.simats.lungsapp.LoginActivity.class);
+                        intent.addFlags(android.content.Intent.FLAG_ACTIVITY_CLEAR_TOP | android.content.Intent.FLAG_ACTIVITY_NEW_TASK | android.content.Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                        startActivity(intent);
+                        requireActivity().finish();
+                    })
+                    .setNegativeButton("Cancel", null)
+                    .show();
             });
         }
 
-        // Help & FAQ Logic
+        // ==================== HELP & FAQ ====================
         View btnHelp = view.findViewById(R.id.btn_help_faq);
         if (btnHelp != null) {
             btnHelp.setOnClickListener(v -> {
@@ -84,7 +132,7 @@ public class SettingsFragment extends Fragment {
             });
         }
 
-        // About & Privacy Logic
+        // ==================== ABOUT & PRIVACY ====================
         View btnAbout = view.findViewById(R.id.btn_about);
         if (btnAbout != null) {
             btnAbout.setOnClickListener(v -> {

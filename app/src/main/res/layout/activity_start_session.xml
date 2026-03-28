@@ -2,11 +2,11 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/bg_screen"
     android:padding="24dp"
-    android:paddingTop="80dp"
     tools:context=".StartSessionActivity">
 
     <!-- Header -->
@@ -103,9 +103,10 @@
                             app:tint="@color/white"/>
 
                         <TextView
+                            android:id="@+id/tv_start_duration"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="10 min"
+                            android:text="3 min"
                             android:textColor="@color/white"
                             android:textSize="18sp"
                             android:textStyle="bold"
@@ -135,6 +136,7 @@
                             app:tint="@color/white"/>
 
                         <TextView
+                            android:id="@+id/tv_start_target"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="2000 ml"
@@ -167,9 +169,10 @@
                             app:tint="@color/white"/>
 
                         <TextView
+                            android:id="@+id/tv_start_cycles"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="10"
+                            android:text="3"
                             android:textColor="@color/white"
                             android:textSize="18sp"
                             android:textStyle="bold"
@@ -301,7 +304,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Quick Tips"
-                            android:textColor="@color/text_note_blue"
+                            android:textColor="@color/brand_primary"
                             android:textSize="18sp"
                             android:textStyle="bold"
                             android:layout_marginStart="12dp"/>
@@ -312,7 +315,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="\u2022 Breathe through your nose when inhaling\n\n\u2022 Keep your mouth slightly open when exhaling\n\n\u2022 Focus on slow, controlled breaths"
-                        android:textColor="@color/text_note_blue"
+                        android:textColor="@color/text_primary"
                         android:textSize="15sp"
                         android:lineSpacingExtra="6dp"/>
 

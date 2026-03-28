@@ -2,6 +2,7 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/training_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/bg_screen"
@@ -43,7 +44,7 @@
             android:id="@+id/tv_session_timer"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="0:03"
+            android:text="0:00"
             android:textColor="@color/text_primary"
             android:textSize="20sp"
             android:textStyle="bold" />
@@ -107,10 +108,12 @@
         android:layout_marginBottom="32dp">
 
         <TextView
-            android:id="@+id/tv_instruction"
-            android:layout_width="120dp"
-            android:layout_height="40dp"
+            android:id="@+id/id_instruction_badge"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:minHeight="40dp"
             android:background="@drawable/bg_pill_blue"
+            android:padding="8dp"
             android:gravity="center"
             android:text="Breathe In"
             android:textColor="@color/white"
@@ -128,7 +131,7 @@
             android:layout_height="260dp"
             android:indeterminate="false"
             android:max="100"
-            android:progress="60"
+            android:progress="0"
             android:progressDrawable="@drawable/circular_progress_bar"
             android:rotation="-90"
             app:layout_constraintStart_toStartOf="parent"
@@ -140,7 +143,7 @@
             android:id="@+id/tv_countdown"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="1"
+            android:text="0"
             android:textColor="@color/text_primary"
             android:textSize="80sp"
             android:textStyle="bold"
@@ -202,9 +205,10 @@
                     android:layout_marginStart="12dp">
 
                     <TextView
+                        android:id="@+id/tv_current_volume_val"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="1850 ml"
+                        android:text="0 ml"
                         android:textColor="@color/text_primary"
                         android:textSize="20sp"
                         android:textStyle="bold"/>
@@ -233,6 +237,7 @@
                 android:gravity="center">
 
                 <TextView
+                    android:id="@+id/tv_target_volume_val"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="2000 ml"

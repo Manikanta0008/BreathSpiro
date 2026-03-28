@@ -91,11 +91,12 @@
                     android:padding="20dp">
                     
                     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
-                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Inspiratory Strength" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="85 %" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Inhale Accuracy" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
+                        <TextView android:id="@+id/tv_metric1_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="85 %" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
                     </LinearLayout>
                     
                     <ProgressBar
+                        android:id="@+id/pb_metric1"
                         style="?android:attr/progressBarStyleHorizontal"
                         android:layout_width="match_parent"
                         android:layout_height="12dp"
@@ -103,7 +104,7 @@
                         android:max="100"
                         android:progress="85"/>
 
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Excellent performance" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
+                    <TextView android:id="@+id/tv_metric1_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Excellent performance" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
@@ -122,11 +123,12 @@
                     android:padding="20dp">
                     
                     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
-                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Expiratory Control" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="72 %" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Exhale Accuracy" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
+                        <TextView android:id="@+id/tv_metric2_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="72 %" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
                     </LinearLayout>
                     
                     <ProgressBar
+                        android:id="@+id/pb_metric2"
                         style="?android:attr/progressBarStyleHorizontal"
                         android:layout_width="match_parent"
                         android:layout_height="12dp"
@@ -134,7 +136,7 @@
                         android:max="100"
                         android:progress="72"/>
 
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Good, keep practicing" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
+                    <TextView android:id="@+id/tv_metric2_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Good, keep practicing" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
@@ -153,11 +155,12 @@
                     android:padding="20dp">
                     
                     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
-                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Breath Holding" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="90 %" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Hold Accuracy" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
+                        <TextView android:id="@+id/tv_metric3_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="90 %" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
                     </LinearLayout>
                     
                     <ProgressBar
+                        android:id="@+id/pb_metric3"
                         style="?android:attr/progressBarStyleHorizontal"
                         android:layout_width="match_parent"
                         android:layout_height="12dp"
@@ -165,7 +168,7 @@
                         android:max="100"
                         android:progress="90"/>
 
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Excellent performance" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
+                    <TextView android:id="@+id/tv_metric3_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Excellent performance" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
@@ -184,11 +187,12 @@
                     android:padding="20dp">
                     
                     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
-                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Rhythm Consistency" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="88 %" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Overall Rhythm Consistency" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
+                        <TextView android:id="@+id/tv_metric4_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="88 %" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
                     </LinearLayout>
                     
                     <ProgressBar
+                        android:id="@+id/pb_metric4"
                         style="?android:attr/progressBarStyleHorizontal"
                         android:layout_width="match_parent"
                         android:layout_height="12dp"
@@ -196,40 +200,11 @@
                         android:max="100"
                         android:progress="88"/>
 
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Excellent performance" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
+                    <TextView android:id="@+id/tv_metric4_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Excellent performance" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
-            <!-- Metric 5: Volume Achievement -->
-            <androidx.cardview.widget.CardView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp"
-                app:cardCornerRadius="16dp"
-                app:cardElevation="0dp"
-                app:cardBackgroundColor="@color/bg_card">
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:padding="20dp">
-                    
-                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
-                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Volume Achievement" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="78 %" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp"/>
-                    </LinearLayout>
-                    
-                    <ProgressBar
-                        style="?android:attr/progressBarStyleHorizontal"
-                        android:layout_width="match_parent"
-                        android:layout_height="12dp"
-                        android:progressDrawable="@drawable/progress_bar_orange_rounded"
-                        android:max="100"
-                        android:progress="78"/>
 
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Good, keep practicing" android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
-                </LinearLayout>
-            </androidx.cardview.widget.CardView>
 
             <!-- Recommendation Card -->
             <androidx.constraintlayout.widget.ConstraintLayout
@@ -251,6 +226,7 @@
                     app:layout_constraintTop_toTopOf="parent"/>
 
                 <TextView
+                    android:id="@+id/tv_recommendation"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Focus on controlling your exhale phase. Try to release air more slowly and steadily to improve your expiratory control score."

@@ -1,5 +1,6 @@
 package com.simats.lungsapp;
 
+import android.view.View;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
@@ -25,9 +26,20 @@ public class SmokingHistoryActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_smoking_history);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content), (v, insets) -> {
+        View mainView = findViewById(R.id.main);
+        int initialPaddingTop = mainView.getPaddingTop();
+        int initialPaddingBottom = mainView.getPaddingBottom();
+        int initialPaddingLeft = mainView.getPaddingLeft();
+        int initialPaddingRight = mainView.getPaddingRight();
+
+        ViewCompat.setOnApplyWindowInsetsListener(mainView, (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            v.setPadding(
+                initialPaddingLeft + systemBars.left,
+                initialPaddingTop + systemBars.top,
+                initialPaddingRight + systemBars.right,
+                initialPaddingBottom + systemBars.bottom
+            );
             return insets;
         });
 
@@ -76,6 +88,28 @@ public class SmokingHistoryActivity extends AppCompatActivity {
             if (selectedStatus.isEmpty()) {
                 android.widget.Toast.makeText(this, "Please select your smoking status", android.widget.Toast.LENGTH_SHORT).show();
             } else {
+                // Save to Room Database
+                try {
+                    String packYearsStr = etPackYears.getText().toString().trim();
+                    com.simats.lungsapp.data.AppDatabase db = com.simats.lungsapp.data.AppDatabase.getInstance(this);
+                    com.simats.lungsapp.data.UserProfileEntity profile = db.userProfileDao().getProfile();
+
+                    if (profile == null) {
+                        profile = new com.simats.lungsapp.data.UserProfileEntity();
+                        profile.smokingStatus = selectedStatus;
+                        profile.packYears = packYearsStr;
+                        profile.createdAt = System.currentTimeMillis();
+                        profile.updatedAt = System.currentTimeMillis();
+                        db.userProfileDao().insertOrUpdate(profile);
+                    } else {
+                        db.userProfileDao().updateSmokingHistory(profile.id, selectedStatus, packYearsStr, System.currentTimeMillis());
+                    }
+                    android.util.Log.d("ROOM", "Smoking saved: " + selectedStatus);
+                    // Data saved locally
+                } catch (Exception e) {
+                    android.util.Log.e("ROOM", "Error saving smoking: " + e.getMessage());
+                }
+
                 // Navigate to Step 4: Respiratory Rate
                 Intent intent = new Intent(SmokingHistoryActivity.this, RespiratoryRateActivity.class);
                 startActivity(intent);

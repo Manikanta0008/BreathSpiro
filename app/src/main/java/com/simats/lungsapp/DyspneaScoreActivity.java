@@ -33,9 +33,20 @@ public class DyspneaScoreActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_dyspnea_score);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content), (v, insets) -> {
+        View mainView = findViewById(R.id.main);
+        int initialPaddingTop = mainView.getPaddingTop();
+        int initialPaddingBottom = mainView.getPaddingBottom();
+        int initialPaddingLeft = mainView.getPaddingLeft();
+        int initialPaddingRight = mainView.getPaddingRight();
+
+        ViewCompat.setOnApplyWindowInsetsListener(mainView, (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            v.setPadding(
+                initialPaddingLeft + systemBars.left,
+                initialPaddingTop + systemBars.top,
+                initialPaddingRight + systemBars.right,
+                initialPaddingBottom + systemBars.bottom
+            );
             return insets;
         });
 
@@ -109,6 +120,30 @@ public class DyspneaScoreActivity extends AppCompatActivity {
     }
 
     private void navigateNext() {
+        // Save to Room Database
+        try {
+            if (selectedPosition != -1 && selectedPosition < borgItems.size()) {
+                BorgItem selected = borgItems.get(selectedPosition);
+                com.simats.lungsapp.data.AppDatabase db = com.simats.lungsapp.data.AppDatabase.getInstance(this);
+                com.simats.lungsapp.data.UserProfileEntity profile = db.userProfileDao().getProfile();
+
+                if (profile == null) {
+                    profile = new com.simats.lungsapp.data.UserProfileEntity();
+                    profile.dyspneaScore = selected.rating;
+                    profile.dyspneaDescription = selected.description;
+                    profile.createdAt = System.currentTimeMillis();
+                    profile.updatedAt = System.currentTimeMillis();
+                    db.userProfileDao().insertOrUpdate(profile);
+                } else {
+                    db.userProfileDao().updateDyspneaScore(profile.id, selected.rating, selected.description, System.currentTimeMillis());
+                }
+                android.util.Log.d("ROOM", "Dyspnea saved: " + selected.rating);
+                // Data saved locally
+            }
+        } catch (Exception e) {
+            android.util.Log.e("ROOM", "Error saving dyspnea: " + e.getMessage());
+        }
+
         // Navigate to Step 7: Muscle Strength
         Intent intent = new Intent(DyspneaScoreActivity.this, MuscleStrengthActivity.class);
         startActivity(intent);

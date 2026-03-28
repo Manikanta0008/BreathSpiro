@@ -13,8 +13,7 @@
         android:layout_height="wrap_content"
         android:background="@color/bg_card"
         android:padding="24dp"
-        android:elevation="2dp"
-        android:fitsSystemWindows="true">
+        android:elevation="2dp">
 
         <ImageView
             android:id="@+id/btn_back_progress"
@@ -82,6 +81,7 @@
                             android:textColor="@color/text_primary"/>
                         
                         <TextView
+                            android:id="@+id/tv_date_range"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Oct 24 - 30"
@@ -89,12 +89,56 @@
                             android:textColor="@color/text_secondary"/>
                     </LinearLayout>
 
-                    <!-- Chart Placeholder -->
-                    <View
+                    <!-- Chart -->
+                    <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="120dp"
-                        android:background="@android:color/transparent"/> 
-                    <!-- This empty view matches the screenshot's empty area -->
+                        android:orientation="horizontal"
+                        android:weightSum="7"
+                        android:layout_marginTop="16dp">
+
+                        <!-- Mon -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:weightSum="1" android:paddingHorizontal="10dp">
+                            <View android:id="@+id/space_mon" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                            <View android:id="@+id/bar_mon" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0" android:background="@drawable/bg_bar_chart"/>
+                        </LinearLayout>
+
+                        <!-- Tue -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:weightSum="1" android:paddingHorizontal="10dp">
+                            <View android:id="@+id/space_tue" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                            <View android:id="@+id/bar_tue" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0" android:background="@drawable/bg_bar_chart"/>
+                        </LinearLayout>
+
+                        <!-- Wed -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:weightSum="1" android:paddingHorizontal="10dp">
+                            <View android:id="@+id/space_wed" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                            <View android:id="@+id/bar_wed" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0" android:background="@drawable/bg_bar_chart"/>
+                        </LinearLayout>
+
+                        <!-- Thu -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:weightSum="1" android:paddingHorizontal="10dp">
+                            <View android:id="@+id/space_thu" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                            <View android:id="@+id/bar_thu" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0" android:background="@drawable/bg_bar_chart"/>
+                        </LinearLayout>
+
+                        <!-- Fri -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:weightSum="1" android:paddingHorizontal="10dp">
+                            <View android:id="@+id/space_fri" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                            <View android:id="@+id/bar_fri" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0" android:background="@drawable/bg_bar_chart"/>
+                        </LinearLayout>
+
+                        <!-- Sat -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:weightSum="1" android:paddingHorizontal="10dp">
+                            <View android:id="@+id/space_sat" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                            <View android:id="@+id/bar_sat" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0" android:background="@drawable/bg_bar_chart"/>
+                        </LinearLayout>
+
+                        <!-- Sun -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:weightSum="1" android:paddingHorizontal="10dp">
+                            <View android:id="@+id/space_sun" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                            <View android:id="@+id/bar_sun" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0" android:background="@drawable/bg_bar_chart"/>
+                        </LinearLayout>
+                    </LinearLayout>
 
                     <!-- Day Labels -->
                     <LinearLayout
@@ -104,13 +148,13 @@
                         android:weightSum="7"
                         android:layout_marginTop="8dp">
                         
-                        <TextView android:text="Mon" style="@style/DayLabelStyle"/>
-                        <TextView android:text="Tue" style="@style/DayLabelStyle"/>
-                        <TextView android:text="Wed" style="@style/DayLabelStyle"/>
-                        <TextView android:text="Thu" style="@style/DayLabelStyle"/>
-                        <TextView android:text="Fri" style="@style/DayLabelStyle"/>
-                        <TextView android:text="Sat" style="@style/DayLabelStyle"/>
-                        <TextView android:text="Sun" style="@style/DayLabelStyle"/>
+                        <TextView android:id="@+id/label_day_1" android:text="Mon" style="@style/DayLabelStyle"/>
+                        <TextView android:id="@+id/label_day_2" android:text="Tue" style="@style/DayLabelStyle"/>
+                        <TextView android:id="@+id/label_day_3" android:text="Wed" style="@style/DayLabelStyle"/>
+                        <TextView android:id="@+id/label_day_4" android:text="Thu" style="@style/DayLabelStyle"/>
+                        <TextView android:id="@+id/label_day_5" android:text="Fri" style="@style/DayLabelStyle"/>
+                        <TextView android:id="@+id/label_day_6" android:text="Sat" style="@style/DayLabelStyle"/>
+                        <TextView android:id="@+id/label_day_7" android:text="Sun" style="@style/DayLabelStyle"/>
                     </LinearLayout>
 
                 </LinearLayout>
@@ -154,18 +198,20 @@
                             android:textColor="@color/text_primary"
                             android:textSize="14sp"/>
                         <TextView
+                            android:id="@+id/tv_session_duration_val"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="12 / 15 min"
+                            android:text="0 / 15 min"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"/>
                     </LinearLayout>
                     
                     <ProgressBar
+                        android:id="@+id/pb_session_duration"
                         style="?android:attr/progressBarStyleHorizontal"
                         android:layout_width="match_parent"
                         android:layout_height="6dp"
-                        android:progress="80"
+                        android:progress="0"
                         android:progressTint="@color/brand_primary"
                         android:layout_marginBottom="16dp"/>
 
@@ -183,19 +229,21 @@
                             android:textColor="@color/text_primary"
                             android:textSize="14sp"/>
                         <TextView
+                            android:id="@+id/tv_volume_target_val"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="1.8 / 2.0 L"
+                            android:text="0.0 / 2.0 L"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"/>
                     </LinearLayout>
                     
                     <ProgressBar
+                        android:id="@+id/pb_volume_target"
                         style="?android:attr/progressBarStyleHorizontal"
                         android:layout_width="match_parent"
                         android:layout_height="6dp"
-                        android:progress="90"
-                        android:progressTint="@color/step_hold_green"
+                        android:progress="0"
+                        android:progressTint="#D32F2F"
                         android:layout_marginBottom="16dp"/>
 
                     <!-- Cycles -->
@@ -212,19 +260,21 @@
                             android:textColor="@color/text_primary"
                             android:textSize="14sp"/>
                         <TextView
+                            android:id="@+id/tv_cycles_val"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="8 / 10"
+                            android:text="0 / 10"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"/>
                     </LinearLayout>
                     
                     <ProgressBar
+                        android:id="@+id/pb_cycles"
                         style="?android:attr/progressBarStyleHorizontal"
                         android:layout_width="match_parent"
                         android:layout_height="6dp"
-                        android:progress="80"
-                        android:progressTint="@color/step_exhale_orange"
+                        android:progress="0"
+                        android:progressTint="#FF5252"
                         android:layout_marginBottom="0dp"/>
 
                 </LinearLayout>
@@ -291,6 +341,42 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="Trend Analysis"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+                
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_chevron_right"
+                    app:tint="@color/text_secondary"/>
+            </LinearLayout>
+
+            <!-- Export PDF Report -->
+            <LinearLayout
+                android:id="@+id/btn_export_pdf"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/bg_menu_item"
+                android:padding="16dp"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_download"
+                    android:layout_marginEnd="16dp"
+                    app:tint="#10b981"/>
+                
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Export PDF Report"
                     android:textColor="@color/text_primary"
                     android:textSize="16sp"
                     android:textStyle="bold"/>

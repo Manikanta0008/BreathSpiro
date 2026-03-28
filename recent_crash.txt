@@ -1,0 +1,4513 @@
+﻿
+> 02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 12066
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.lungsapp/com.simats.lungsapp.
+StartSessionActivity}: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: Caused by: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: Caused by: java.lang
+.UnsupportedOperationException: 
+Binary XML file line #281: You must 
+supply a layout_width attribute., th
+eme={InheritanceMap=[id=0x7f11026cco
+m.simats.lungsapp:style/Theme.LungsA
+pp, id=0x7f110058com.simats.lungsapp
+:style/Base.Theme.LungsApp, id=0x7f1
+1027bcom.simats.lungsapp:style/Theme
+.Material3.DayNight.NoActionBar, id=
+0x7f110273com.simats.lungsapp:style/
+Theme.Material3.Dark.NoActionBar, id
+=0x7f11026dcom.simats.lungsapp:style
+/Theme.Material3.Dark, id=0x7f110059
+com.simats.lungsapp:style/Base.Theme
+.Material3.Dark, id=0x7f1100afcom.si
+mats.lungsapp:style/Base.V24.Theme.M
+aterial3.Dark, id=0x7f110089com.sima
+ts.lungsapp:style/Base.V14.Theme.Mat
+erial3.Dark, id=0x7f11028bcom.simats
+.lungsapp:style/Theme.MaterialCompon
+ents, id=0x7f110065com.simats.lungsa
+pp:style/Base.Theme.MaterialComponen
+ts, id=0x7f1100a4com.simats.lungsapp
+:style/Base.V21.Theme.MaterialCompon
+ents, id=0x7f110091com.simats.lungsa
+pp:style/Base.V14.Theme.MaterialComp
+onents, id=0x7f110092com.simats.lung
+sapp:style/Base.V14.Theme.MaterialCo
+mponents.Bridge, id=0x7f110142com.si
+mats.lungsapp:style/Platform.Materia
+lComponents, id=0x7f110250com.simats
+.lungsapp:style/Theme.AppCompat, id=
+0x7f11004acom.simats.lungsapp:style/
+Base.Theme.AppCompat, id=0x7f1100b6c
+om.simats.lungsapp:style/Base.V28.Th
+eme.AppCompat, id=0x7f1100b3com.sima
+ts.lungsapp:style/Base.V26.Theme.App
+Compat, id=0x7f1100adcom.simats.lung
+sapp:style/Base.V23.Theme.AppCompat,
+ id=0x7f1100abcom.simats.lungsapp:st
+yle/Base.V22.Theme.AppCompat, id=0x7
+f1100a0com.simats.lungsapp:style/Bas
+e.V21.Theme.AppCompat, id=0x7f1100b8
+com.simats.lungsapp:style/Base.V7.Th
+eme.AppCompat, id=0x7f110140com.sima
+ts.lungsapp:style/Platform.AppCompat
+, id=0x7f11014bcom.simats.lungsapp:s
+tyle/Platform.V25.AppCompat, id=0x10
+3022eandroid:style/Theme.Material.No
+ActionBar, id=0x1030224android:style
+/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.content.
+res.TypedArray.getLayoutDimension(Ty
+pedArray.java:847)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$LayoutParams.setBaseAttribute
+s(ViewGroup.java:8616)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$MarginLayoutParams.<init>(Vie
+wGroup.java:8814)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout$LayoutParams.<init>(Line
+arLayout.java:2100)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:1994)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:89)
+  02-05 13:17:36.002 12066 12066 E 
+AndroidRuntime: 	at android.view.Lay
+outInflater.rInflate(LayoutInflater.
+java:1038)
+> 02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 16258
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.lungsapp/com.simats.lungsapp.
+StartSessionActivity}: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  02-05 13:21:24.837 16258 16258 E 
+AndroidRuntime: Caused by: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:21:24.838 16258 16258 E 
+AndroidRuntime: Caused by: java.lang
+.UnsupportedOperationException: 
+Binary XML file line #281: You must 
+supply a layout_width attribute., th
+eme={InheritanceMap=[id=0x7f11026cco
+m.simats.lungsapp:style/Theme.LungsA
+pp, id=0x7f110058com.simats.lungsapp
+:style/Base.Theme.LungsApp, id=0x7f1
+1027bcom.simats.lungsapp:style/Theme
+.Material3.DayNight.NoActionBar, id=
+0x7f110273com.simats.lungsapp:style/
+Theme.Material3.Dark.NoActionBar, id
+=0x7f11026dcom.simats.lungsapp:style
+/Theme.Material3.Dark, id=0x7f110059
+com.simats.lungsapp:style/Base.Theme
+.Material3.Dark, id=0x7f1100afcom.si
+mats.lungsapp:style/Base.V24.Theme.M
+aterial3.Dark, id=0x7f110089com.sima
+ts.lungsapp:style/Base.V14.Theme.Mat
+erial3.Dark, id=0x7f11028bcom.simats
+.lungsapp:style/Theme.MaterialCompon
+ents, id=0x7f110065com.simats.lungsa
+pp:style/Base.Theme.MaterialComponen
+ts, id=0x7f1100a4com.simats.lungsapp
+:style/Base.V21.Theme.MaterialCompon
+ents, id=0x7f110091com.simats.lungsa
+pp:style/Base.V14.Theme.MaterialComp
+onents, id=0x7f110092com.simats.lung
+sapp:style/Base.V14.Theme.MaterialCo
+mponents.Bridge, id=0x7f110142com.si
+mats.lungsapp:style/Platform.Materia
+lComponents, id=0x7f110250com.simats
+.lungsapp:style/Theme.AppCompat, id=
+0x7f11004acom.simats.lungsapp:style/
+Base.Theme.AppCompat, id=0x7f1100b6c
+om.simats.lungsapp:style/Base.V28.Th
+eme.AppCompat, id=0x7f1100b3com.sima
+ts.lungsapp:style/Base.V26.Theme.App
+Compat, id=0x7f1100adcom.simats.lung
+sapp:style/Base.V23.Theme.AppCompat,
+ id=0x7f1100abcom.simats.lungsapp:st
+yle/Base.V22.Theme.AppCompat, id=0x7
+f1100a0com.simats.lungsapp:style/Bas
+e.V21.Theme.AppCompat, id=0x7f1100b8
+com.simats.lungsapp:style/Base.V7.Th
+eme.AppCompat, id=0x7f110140com.sima
+ts.lungsapp:style/Platform.AppCompat
+, id=0x7f11014bcom.simats.lungsapp:s
+tyle/Platform.V25.AppCompat, id=0x10
+3022eandroid:style/Theme.Material.No
+ActionBar, id=0x1030224android:style
+/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:21:24.838 16258 16258 E 
+AndroidRuntime: 	at android.content.
+res.TypedArray.getLayoutDimension(Ty
+pedArray.java:847)
+  02-05 13:21:24.838 16258 16258 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$LayoutParams.setBaseAttribute
+s(ViewGroup.java:8616)
+  02-05 13:21:24.838 16258 16258 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$MarginLayoutParams.<init>(Vie
+wGroup.java:8814)
+  02-05 13:21:24.838 16258 16258 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout$LayoutParams.<init>(Line
+arLayout.java:2100)
+  02-05 13:21:24.838 16258 16258 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:1994)
+  02-05 13:21:24.838 16258 16258 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:89)
+  02-05 13:21:24.838 16258 16258 E 
+AndroidRuntime: 	at android.view.Lay
+outInflater.rInflate(LayoutInflater.
+java:1038)
+> 02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 20437
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.lungsapp/com.simats.lungsapp.
+StartSessionActivity}: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: Caused by: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: Caused by: java.lang
+.UnsupportedOperationException: 
+Binary XML file line #281: You must 
+supply a layout_width attribute., th
+eme={InheritanceMap=[id=0x7f11026cco
+m.simats.lungsapp:style/Theme.LungsA
+pp, id=0x7f110058com.simats.lungsapp
+:style/Base.Theme.LungsApp, id=0x7f1
+1027bcom.simats.lungsapp:style/Theme
+.Material3.DayNight.NoActionBar, id=
+0x7f110273com.simats.lungsapp:style/
+Theme.Material3.Dark.NoActionBar, id
+=0x7f11026dcom.simats.lungsapp:style
+/Theme.Material3.Dark, id=0x7f110059
+com.simats.lungsapp:style/Base.Theme
+.Material3.Dark, id=0x7f1100afcom.si
+mats.lungsapp:style/Base.V24.Theme.M
+aterial3.Dark, id=0x7f110089com.sima
+ts.lungsapp:style/Base.V14.Theme.Mat
+erial3.Dark, id=0x7f11028bcom.simats
+.lungsapp:style/Theme.MaterialCompon
+ents, id=0x7f110065com.simats.lungsa
+pp:style/Base.Theme.MaterialComponen
+ts, id=0x7f1100a4com.simats.lungsapp
+:style/Base.V21.Theme.MaterialCompon
+ents, id=0x7f110091com.simats.lungsa
+pp:style/Base.V14.Theme.MaterialComp
+onents, id=0x7f110092com.simats.lung
+sapp:style/Base.V14.Theme.MaterialCo
+mponents.Bridge, id=0x7f110142com.si
+mats.lungsapp:style/Platform.Materia
+lComponents, id=0x7f110250com.simats
+.lungsapp:style/Theme.AppCompat, id=
+0x7f11004acom.simats.lungsapp:style/
+Base.Theme.AppCompat, id=0x7f1100b6c
+om.simats.lungsapp:style/Base.V28.Th
+eme.AppCompat, id=0x7f1100b3com.sima
+ts.lungsapp:style/Base.V26.Theme.App
+Compat, id=0x7f1100adcom.simats.lung
+sapp:style/Base.V23.Theme.AppCompat,
+ id=0x7f1100abcom.simats.lungsapp:st
+yle/Base.V22.Theme.AppCompat, id=0x7
+f1100a0com.simats.lungsapp:style/Bas
+e.V21.Theme.AppCompat, id=0x7f1100b8
+com.simats.lungsapp:style/Base.V7.Th
+eme.AppCompat, id=0x7f110140com.sima
+ts.lungsapp:style/Platform.AppCompat
+, id=0x7f11014bcom.simats.lungsapp:s
+tyle/Platform.V25.AppCompat, id=0x10
+3022eandroid:style/Theme.Material.No
+ActionBar, id=0x1030224android:style
+/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.content.
+res.TypedArray.getLayoutDimension(Ty
+pedArray.java:847)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$LayoutParams.setBaseAttribute
+s(ViewGroup.java:8616)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$MarginLayoutParams.<init>(Vie
+wGroup.java:8814)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout$LayoutParams.<init>(Line
+arLayout.java:2100)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:1994)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:89)
+  02-05 13:26:01.730 20437 20437 E 
+AndroidRuntime: 	at android.view.Lay
+outInflater.rInflate(LayoutInflater.
+java:1038)
+> 02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 25228
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.lungsapp/com.simats.lungsapp.
+StartSessionActivity}: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: Caused by: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: Caused by: java.lang
+.UnsupportedOperationException: 
+Binary XML file line #281: You must 
+supply a layout_width attribute., th
+eme={InheritanceMap=[id=0x7f11026cco
+m.simats.lungsapp:style/Theme.LungsA
+pp, id=0x7f110058com.simats.lungsapp
+:style/Base.Theme.LungsApp, id=0x7f1
+1027bcom.simats.lungsapp:style/Theme
+.Material3.DayNight.NoActionBar, id=
+0x7f110273com.simats.lungsapp:style/
+Theme.Material3.Dark.NoActionBar, id
+=0x7f11026dcom.simats.lungsapp:style
+/Theme.Material3.Dark, id=0x7f110059
+com.simats.lungsapp:style/Base.Theme
+.Material3.Dark, id=0x7f1100afcom.si
+mats.lungsapp:style/Base.V24.Theme.M
+aterial3.Dark, id=0x7f110089com.sima
+ts.lungsapp:style/Base.V14.Theme.Mat
+erial3.Dark, id=0x7f11028bcom.simats
+.lungsapp:style/Theme.MaterialCompon
+ents, id=0x7f110065com.simats.lungsa
+pp:style/Base.Theme.MaterialComponen
+ts, id=0x7f1100a4com.simats.lungsapp
+:style/Base.V21.Theme.MaterialCompon
+ents, id=0x7f110091com.simats.lungsa
+pp:style/Base.V14.Theme.MaterialComp
+onents, id=0x7f110092com.simats.lung
+sapp:style/Base.V14.Theme.MaterialCo
+mponents.Bridge, id=0x7f110142com.si
+mats.lungsapp:style/Platform.Materia
+lComponents, id=0x7f110250com.simats
+.lungsapp:style/Theme.AppCompat, id=
+0x7f11004acom.simats.lungsapp:style/
+Base.Theme.AppCompat, id=0x7f1100b6c
+om.simats.lungsapp:style/Base.V28.Th
+eme.AppCompat, id=0x7f1100b3com.sima
+ts.lungsapp:style/Base.V26.Theme.App
+Compat, id=0x7f1100adcom.simats.lung
+sapp:style/Base.V23.Theme.AppCompat,
+ id=0x7f1100abcom.simats.lungsapp:st
+yle/Base.V22.Theme.AppCompat, id=0x7
+f1100a0com.simats.lungsapp:style/Bas
+e.V21.Theme.AppCompat, id=0x7f1100b8
+com.simats.lungsapp:style/Base.V7.Th
+eme.AppCompat, id=0x7f110140com.sima
+ts.lungsapp:style/Platform.AppCompat
+, id=0x7f11014bcom.simats.lungsapp:s
+tyle/Platform.V25.AppCompat, id=0x10
+3022eandroid:style/Theme.Material.No
+ActionBar, id=0x1030224android:style
+/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.content.
+res.TypedArray.getLayoutDimension(Ty
+pedArray.java:847)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$LayoutParams.setBaseAttribute
+s(ViewGroup.java:8616)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$MarginLayoutParams.<init>(Vie
+wGroup.java:8814)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout$LayoutParams.<init>(Line
+arLayout.java:2100)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:1994)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:89)
+  02-05 13:36:54.213 25228 25228 E 
+AndroidRuntime: 	at android.view.Lay
+outInflater.rInflate(LayoutInflater.
+java:1038)
+> 02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 26731
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.lungsapp/com.simats.lungsapp.
+StartSessionActivity}: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: Caused by: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: Caused by: java.lang
+.UnsupportedOperationException: 
+Binary XML file line #281: You must 
+supply a layout_width attribute., th
+eme={InheritanceMap=[id=0x7f11026cco
+m.simats.lungsapp:style/Theme.LungsA
+pp, id=0x7f110058com.simats.lungsapp
+:style/Base.Theme.LungsApp, id=0x7f1
+1027bcom.simats.lungsapp:style/Theme
+.Material3.DayNight.NoActionBar, id=
+0x7f110273com.simats.lungsapp:style/
+Theme.Material3.Dark.NoActionBar, id
+=0x7f11026dcom.simats.lungsapp:style
+/Theme.Material3.Dark, id=0x7f110059
+com.simats.lungsapp:style/Base.Theme
+.Material3.Dark, id=0x7f1100afcom.si
+mats.lungsapp:style/Base.V24.Theme.M
+aterial3.Dark, id=0x7f110089com.sima
+ts.lungsapp:style/Base.V14.Theme.Mat
+erial3.Dark, id=0x7f11028bcom.simats
+.lungsapp:style/Theme.MaterialCompon
+ents, id=0x7f110065com.simats.lungsa
+pp:style/Base.Theme.MaterialComponen
+ts, id=0x7f1100a4com.simats.lungsapp
+:style/Base.V21.Theme.MaterialCompon
+ents, id=0x7f110091com.simats.lungsa
+pp:style/Base.V14.Theme.MaterialComp
+onents, id=0x7f110092com.simats.lung
+sapp:style/Base.V14.Theme.MaterialCo
+mponents.Bridge, id=0x7f110142com.si
+mats.lungsapp:style/Platform.Materia
+lComponents, id=0x7f110250com.simats
+.lungsapp:style/Theme.AppCompat, id=
+0x7f11004acom.simats.lungsapp:style/
+Base.Theme.AppCompat, id=0x7f1100b6c
+om.simats.lungsapp:style/Base.V28.Th
+eme.AppCompat, id=0x7f1100b3com.sima
+ts.lungsapp:style/Base.V26.Theme.App
+Compat, id=0x7f1100adcom.simats.lung
+sapp:style/Base.V23.Theme.AppCompat,
+ id=0x7f1100abcom.simats.lungsapp:st
+yle/Base.V22.Theme.AppCompat, id=0x7
+f1100a0com.simats.lungsapp:style/Bas
+e.V21.Theme.AppCompat, id=0x7f1100b8
+com.simats.lungsapp:style/Base.V7.Th
+eme.AppCompat, id=0x7f110140com.sima
+ts.lungsapp:style/Platform.AppCompat
+, id=0x7f11014bcom.simats.lungsapp:s
+tyle/Platform.V25.AppCompat, id=0x10
+3022eandroid:style/Theme.Material.No
+ActionBar, id=0x1030224android:style
+/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.content.
+res.TypedArray.getLayoutDimension(Ty
+pedArray.java:847)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$LayoutParams.setBaseAttribute
+s(ViewGroup.java:8616)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$MarginLayoutParams.<init>(Vie
+wGroup.java:8814)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout$LayoutParams.<init>(Line
+arLayout.java:2100)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:1994)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:89)
+  02-05 13:39:05.177 26731 26731 E 
+AndroidRuntime: 	at android.view.Lay
+outInflater.rInflate(LayoutInflater.
+java:1038)
+> 02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 32618
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.lungsapp/com.simats.lungsapp.
+StartSessionActivity}: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: Caused by: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: Caused by: java.lang
+.UnsupportedOperationException: 
+Binary XML file line #281: You must 
+supply a layout_width attribute., th
+eme={InheritanceMap=[id=0x7f11026cco
+m.simats.lungsapp:style/Theme.LungsA
+pp, id=0x7f110058com.simats.lungsapp
+:style/Base.Theme.LungsApp, id=0x7f1
+1027bcom.simats.lungsapp:style/Theme
+.Material3.DayNight.NoActionBar, id=
+0x7f110273com.simats.lungsapp:style/
+Theme.Material3.Dark.NoActionBar, id
+=0x7f11026dcom.simats.lungsapp:style
+/Theme.Material3.Dark, id=0x7f110059
+com.simats.lungsapp:style/Base.Theme
+.Material3.Dark, id=0x7f1100afcom.si
+mats.lungsapp:style/Base.V24.Theme.M
+aterial3.Dark, id=0x7f110089com.sima
+ts.lungsapp:style/Base.V14.Theme.Mat
+erial3.Dark, id=0x7f11028bcom.simats
+.lungsapp:style/Theme.MaterialCompon
+ents, id=0x7f110065com.simats.lungsa
+pp:style/Base.Theme.MaterialComponen
+ts, id=0x7f1100a4com.simats.lungsapp
+:style/Base.V21.Theme.MaterialCompon
+ents, id=0x7f110091com.simats.lungsa
+pp:style/Base.V14.Theme.MaterialComp
+onents, id=0x7f110092com.simats.lung
+sapp:style/Base.V14.Theme.MaterialCo
+mponents.Bridge, id=0x7f110142com.si
+mats.lungsapp:style/Platform.Materia
+lComponents, id=0x7f110250com.simats
+.lungsapp:style/Theme.AppCompat, id=
+0x7f11004acom.simats.lungsapp:style/
+Base.Theme.AppCompat, id=0x7f1100b6c
+om.simats.lungsapp:style/Base.V28.Th
+eme.AppCompat, id=0x7f1100b3com.sima
+ts.lungsapp:style/Base.V26.Theme.App
+Compat, id=0x7f1100adcom.simats.lung
+sapp:style/Base.V23.Theme.AppCompat,
+ id=0x7f1100abcom.simats.lungsapp:st
+yle/Base.V22.Theme.AppCompat, id=0x7
+f1100a0com.simats.lungsapp:style/Bas
+e.V21.Theme.AppCompat, id=0x7f1100b8
+com.simats.lungsapp:style/Base.V7.Th
+eme.AppCompat, id=0x7f110140com.sima
+ts.lungsapp:style/Platform.AppCompat
+, id=0x7f11014bcom.simats.lungsapp:s
+tyle/Platform.V25.AppCompat, id=0x10
+3022eandroid:style/Theme.Material.No
+ActionBar, id=0x1030224android:style
+/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.content.
+res.TypedArray.getLayoutDimension(Ty
+pedArray.java:847)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$LayoutParams.setBaseAttribute
+s(ViewGroup.java:8616)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$MarginLayoutParams.<init>(Vie
+wGroup.java:8814)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout$LayoutParams.<init>(Line
+arLayout.java:2100)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:1994)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:89)
+  02-05 13:53:11.897 32618 32618 E 
+AndroidRuntime: 	at android.view.Lay
+outInflater.rInflate(LayoutInflater.
+java:1038)
+> 02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 1518
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.lungsapp/com.simats.lungsapp.
+StartSessionActivity}: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  02-05 14:01:19.995  1518  1518 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  02-05 14:01:19.996  1518  1518 E 
+AndroidRuntime: Caused by: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 14:01:19.996  1518  1518 E 
+AndroidRuntime: Caused by: java.lang
+.UnsupportedOperationException: 
+Binary XML file line #281: You must 
+supply a layout_width attribute., th
+eme={InheritanceMap=[id=0x7f11026cco
+m.simats.lungsapp:style/Theme.LungsA
+pp, id=0x7f110058com.simats.lungsapp
+:style/Base.Theme.LungsApp, id=0x7f1
+1027bcom.simats.lungsapp:style/Theme
+.Material3.DayNight.NoActionBar, id=
+0x7f110273com.simats.lungsapp:style/
+Theme.Material3.Dark.NoActionBar, id
+=0x7f11026dcom.simats.lungsapp:style
+/Theme.Material3.Dark, id=0x7f110059
+com.simats.lungsapp:style/Base.Theme
+.Material3.Dark, id=0x7f1100afcom.si
+mats.lungsapp:style/Base.V24.Theme.M
+aterial3.Dark, id=0x7f110089com.sima
+ts.lungsapp:style/Base.V14.Theme.Mat
+erial3.Dark, id=0x7f11028bcom.simats
+.lungsapp:style/Theme.MaterialCompon
+ents, id=0x7f110065com.simats.lungsa
+pp:style/Base.Theme.MaterialComponen
+ts, id=0x7f1100a4com.simats.lungsapp
+:style/Base.V21.Theme.MaterialCompon
+ents, id=0x7f110091com.simats.lungsa
+pp:style/Base.V14.Theme.MaterialComp
+onents, id=0x7f110092com.simats.lung
+sapp:style/Base.V14.Theme.MaterialCo
+mponents.Bridge, id=0x7f110142com.si
+mats.lungsapp:style/Platform.Materia
+lComponents, id=0x7f110250com.simats
+.lungsapp:style/Theme.AppCompat, id=
+0x7f11004acom.simats.lungsapp:style/
+Base.Theme.AppCompat, id=0x7f1100b6c
+om.simats.lungsapp:style/Base.V28.Th
+eme.AppCompat, id=0x7f1100b3com.sima
+ts.lungsapp:style/Base.V26.Theme.App
+Compat, id=0x7f1100adcom.simats.lung
+sapp:style/Base.V23.Theme.AppCompat,
+ id=0x7f1100abcom.simats.lungsapp:st
+yle/Base.V22.Theme.AppCompat, id=0x7
+f1100a0com.simats.lungsapp:style/Bas
+e.V21.Theme.AppCompat, id=0x7f1100b8
+com.simats.lungsapp:style/Base.V7.Th
+eme.AppCompat, id=0x7f110140com.sima
+ts.lungsapp:style/Platform.AppCompat
+, id=0x7f11014bcom.simats.lungsapp:s
+tyle/Platform.V25.AppCompat, id=0x10
+3022eandroid:style/Theme.Material.No
+ActionBar, id=0x1030224android:style
+/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 14:01:19.996  1518  1518 E 
+AndroidRuntime: 	at android.content.
+res.TypedArray.getLayoutDimension(Ty
+pedArray.java:847)
+  02-05 14:01:19.996  1518  1518 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$LayoutParams.setBaseAttribute
+s(ViewGroup.java:8616)
+  02-05 14:01:19.996  1518  1518 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$MarginLayoutParams.<init>(Vie
+wGroup.java:8814)
+  02-05 14:01:19.996  1518  1518 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout$LayoutParams.<init>(Line
+arLayout.java:2100)
+  02-05 14:01:19.996  1518  1518 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:1994)
+  02-05 14:01:19.996  1518  1518 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:89)
+  02-05 14:01:19.996  1518  1518 E 
+AndroidRuntime: 	at android.view.Lay
+outInflater.rInflate(LayoutInflater.
+java:1038)
+> 02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 10182
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.lungsapp/com.simats.lungsapp.
+StartSessionActivity}: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: Caused by: 
+android.view.InflateException: 
+Binary XML file line #281 in com.sim
+ats.lungsapp:layout/activity_start_s
+ession: Binary XML file line #281: 
+You must supply a layout_width 
+attribute., theme={InheritanceMap=[i
+d=0x7f11026ccom.simats.lungsapp:styl
+e/Theme.LungsApp, id=0x7f110058com.s
+imats.lungsapp:style/Base.Theme.Lung
+sApp, id=0x7f11027bcom.simats.lungsa
+pp:style/Theme.Material3.DayNight.No
+ActionBar, id=0x7f110273com.simats.l
+ungsapp:style/Theme.Material3.Dark.N
+oActionBar, id=0x7f11026dcom.simats.
+lungsapp:style/Theme.Material3.Dark,
+ id=0x7f110059com.simats.lungsapp:st
+yle/Base.Theme.Material3.Dark, id=0x
+7f1100afcom.simats.lungsapp:style/Ba
+se.V24.Theme.Material3.Dark, id=0x7f
+110089com.simats.lungsapp:style/Base
+.V14.Theme.Material3.Dark, id=0x7f11
+028bcom.simats.lungsapp:style/Theme.
+MaterialComponents, id=0x7f110065com
+.simats.lungsapp:style/Base.Theme.Ma
+terialComponents, id=0x7f1100a4com.s
+imats.lungsapp:style/Base.V21.Theme.
+MaterialComponents, id=0x7f110091com
+.simats.lungsapp:style/Base.V14.Them
+e.MaterialComponents, id=0x7f110092c
+om.simats.lungsapp:style/Base.V14.Th
+eme.MaterialComponents.Bridge, id=0x
+7f110142com.simats.lungsapp:style/Pl
+atform.MaterialComponents, id=0x7f11
+0250com.simats.lungsapp:style/Theme.
+AppCompat, id=0x7f11004acom.simats.l
+ungsapp:style/Base.Theme.AppCompat, 
+id=0x7f1100b6com.simats.lungsapp:sty
+le/Base.V28.Theme.AppCompat, id=0x7f
+1100b3com.simats.lungsapp:style/Base
+.V26.Theme.AppCompat, id=0x7f1100adc
+om.simats.lungsapp:style/Base.V23.Th
+eme.AppCompat, id=0x7f1100abcom.sima
+ts.lungsapp:style/Base.V22.Theme.App
+Compat, id=0x7f1100a0com.simats.lung
+sapp:style/Base.V21.Theme.AppCompat,
+ id=0x7f1100b8com.simats.lungsapp:st
+yle/Base.V7.Theme.AppCompat, id=0x7f
+110140com.simats.lungsapp:style/Plat
+form.AppCompat, id=0x7f11014bcom.sim
+ats.lungsapp:style/Platform.V25.AppC
+ompat, id=0x103022eandroid:style/The
+me.Material.NoActionBar, id=0x103022
+4android:style/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: Caused by: java.lang
+.UnsupportedOperationException: 
+Binary XML file line #281: You must 
+supply a layout_width attribute., th
+eme={InheritanceMap=[id=0x7f11026cco
+m.simats.lungsapp:style/Theme.LungsA
+pp, id=0x7f110058com.simats.lungsapp
+:style/Base.Theme.LungsApp, id=0x7f1
+1027bcom.simats.lungsapp:style/Theme
+.Material3.DayNight.NoActionBar, id=
+0x7f110273com.simats.lungsapp:style/
+Theme.Material3.Dark.NoActionBar, id
+=0x7f11026dcom.simats.lungsapp:style
+/Theme.Material3.Dark, id=0x7f110059
+com.simats.lungsapp:style/Base.Theme
+.Material3.Dark, id=0x7f1100afcom.si
+mats.lungsapp:style/Base.V24.Theme.M
+aterial3.Dark, id=0x7f110089com.sima
+ts.lungsapp:style/Base.V14.Theme.Mat
+erial3.Dark, id=0x7f11028bcom.simats
+.lungsapp:style/Theme.MaterialCompon
+ents, id=0x7f110065com.simats.lungsa
+pp:style/Base.Theme.MaterialComponen
+ts, id=0x7f1100a4com.simats.lungsapp
+:style/Base.V21.Theme.MaterialCompon
+ents, id=0x7f110091com.simats.lungsa
+pp:style/Base.V14.Theme.MaterialComp
+onents, id=0x7f110092com.simats.lung
+sapp:style/Base.V14.Theme.MaterialCo
+mponents.Bridge, id=0x7f110142com.si
+mats.lungsapp:style/Platform.Materia
+lComponents, id=0x7f110250com.simats
+.lungsapp:style/Theme.AppCompat, id=
+0x7f11004acom.simats.lungsapp:style/
+Base.Theme.AppCompat, id=0x7f1100b6c
+om.simats.lungsapp:style/Base.V28.Th
+eme.AppCompat, id=0x7f1100b3com.sima
+ts.lungsapp:style/Base.V26.Theme.App
+Compat, id=0x7f1100adcom.simats.lung
+sapp:style/Base.V23.Theme.AppCompat,
+ id=0x7f1100abcom.simats.lungsapp:st
+yle/Base.V22.Theme.AppCompat, id=0x7
+f1100a0com.simats.lungsapp:style/Bas
+e.V21.Theme.AppCompat, id=0x7f1100b8
+com.simats.lungsapp:style/Base.V7.Th
+eme.AppCompat, id=0x7f110140com.sima
+ts.lungsapp:style/Platform.AppCompat
+, id=0x7f11014bcom.simats.lungsapp:s
+tyle/Platform.V25.AppCompat, id=0x10
+3022eandroid:style/Theme.Material.No
+ActionBar, id=0x1030224android:style
+/Theme.Material, 
+id=0x1030005android:style/Theme], Th
+emes=[com.simats.lungsapp:style/Them
+e.LungsApp, forced, com.simats.lungs
+app:style/Theme.AppCompat.Empty, 
+forced, android:style/Theme.DeviceDe
+fault.Light.DarkActionBar, forced]}
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.content.
+res.TypedArray.getLayoutDimension(Ty
+pedArray.java:847)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$LayoutParams.setBaseAttribute
+s(ViewGroup.java:8616)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.view.Vie
+wGroup$MarginLayoutParams.<init>(Vie
+wGroup.java:8814)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout$LayoutParams.<init>(Line
+arLayout.java:2100)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:1994)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.widget.L
+inearLayout.generateLayoutParams(Lin
+earLayout.java:89)
+  02-05 14:02:53.526 10182 10182 E 
+AndroidRuntime: 	at android.view.Lay
+outInflater.rInflate(LayoutInflater.
+java:1038)
+> 02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 30053
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: android.content.Acti
+vityNotFoundException: Unable to 
+find explicit activity class {com.si
+mats.lungsapp/com.simats.lungsapp.Gu
+idedBreathingInteractiveActivity}; 
+have you declared this activity in 
+your AndroidManifest.xml, or does 
+your intent not match its declared 
+<intent-filter>?
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.app.Inst
+rumentation.checkStartActivityResult
+(Instrumentation.java:2454)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.app.Inst
+rumentation.execStartActivity(Instru
+mentation.java:2031)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.app.Acti
+vity.startActivityForResult(Activity
+.java:6193)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at androidx.activit
+y.ComponentActivity.startActivityFor
+Result(ComponentActivity.kt:694)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.app.Acti
+vity.startActivityForResult(Activity
+.java:6150)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at androidx.activit
+y.ComponentActivity.startActivityFor
+Result(ComponentActivity.kt:679)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.app.Acti
+vity.startActivity(Activity.java:665
+3)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.app.Acti
+vity.startActivity(Activity.java:662
+0)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at com.simats.lungs
+app.StartSessionActivity.lambda$onCr
+eate$4$com-simats-lungsapp-StartSess
+ionActivity(StartSessionActivity.jav
+a:76)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at com.simats.lungs
+app.StartSessionActivity$$ExternalSy
+ntheticLambda4.onClick(D8$$Synthetic
+Class:0)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  02-06 11:36:39.724 30053 30053 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  02-11 09:48:29.129 15454 15510 F 
+DEBUG   : *** 
+engrave_tombstone_ucontext ***
+> 02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: FATAL EXCEPTION: 
+OkHttp Dispatcher
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 4384
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 
+java.lang.SecurityException: 
+Permission denied (missing INTERNET 
+permission?)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at java.net.Inet6Ad
+dressImpl.lookupHostByName(Inet6Addr
+essImpl.java:150)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at java.net.Inet6Ad
+dressImpl.lookupAllHostAddr(Inet6Add
+ressImpl.java:103)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at java.net.InetAdd
+ress.getAllByName(InetAddress.java:1
+152)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.Dns.lamb
+da$static$0(Dns.java:39)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.Dns$$Ext
+ernalSyntheticLambda0.lookup(D8$$Syn
+theticClass:0)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.resetNextI
+netSocketAddress(RouteSelector.java:
+171)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.nextProxy(
+RouteSelector.java:135)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.next(Route
+Selector.java:84)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.findConne
+ction(ExchangeFinder.java:187)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.findHealt
+hyConnection(ExchangeFinder.java:108
+)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.find(Exch
+angeFinder.java:88)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.Transmitter.newExchange(
+Transmitter.java:169)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ConnectInterceptor.inter
+cept(ConnectInterceptor.java:41)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.cache.CacheInterceptor.intercept(Ca
+cheInterceptor.java:94)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.BridgeInterceptor.intercept(Br
+idgeInterceptor.java:93)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RetryAndFollowUpInterceptor.in
+tercept(RetryAndFollowUpInterceptor.
+java:88)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:12:47.241  4384  5382 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+> 02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: FATAL EXCEPTION: 
+OkHttp Dispatcher
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 5408
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 
+java.lang.SecurityException: 
+Permission denied (missing INTERNET 
+permission?)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at java.net.Inet6Ad
+dressImpl.lookupHostByName(Inet6Addr
+essImpl.java:150)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at java.net.Inet6Ad
+dressImpl.lookupAllHostAddr(Inet6Add
+ressImpl.java:103)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at java.net.InetAdd
+ress.getAllByName(InetAddress.java:1
+152)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.Dns.lamb
+da$static$0(Dns.java:39)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.Dns$$Ext
+ernalSyntheticLambda0.lookup(D8$$Syn
+theticClass:0)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.resetNextI
+netSocketAddress(RouteSelector.java:
+171)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.nextProxy(
+RouteSelector.java:135)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.next(Route
+Selector.java:84)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.findConne
+ction(ExchangeFinder.java:187)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.findHealt
+hyConnection(ExchangeFinder.java:108
+)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.find(Exch
+angeFinder.java:88)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.Transmitter.newExchange(
+Transmitter.java:169)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ConnectInterceptor.inter
+cept(ConnectInterceptor.java:41)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.cache.CacheInterceptor.intercept(Ca
+cheInterceptor.java:94)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.BridgeInterceptor.intercept(Br
+idgeInterceptor.java:93)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RetryAndFollowUpInterceptor.in
+tercept(RetryAndFollowUpInterceptor.
+java:88)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:13:08.225  5408  6206 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+> 02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: FATAL EXCEPTION: 
+OkHttp Dispatcher
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 10866
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 
+java.lang.SecurityException: 
+Permission denied (missing INTERNET 
+permission?)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at java.net.Inet6Ad
+dressImpl.lookupHostByName(Inet6Addr
+essImpl.java:150)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at java.net.Inet6Ad
+dressImpl.lookupAllHostAddr(Inet6Add
+ressImpl.java:103)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at java.net.InetAdd
+ress.getAllByName(InetAddress.java:1
+152)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.Dns.lamb
+da$static$0(Dns.java:39)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.Dns$$Ext
+ernalSyntheticLambda0.lookup(D8$$Syn
+theticClass:0)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.resetNextI
+netSocketAddress(RouteSelector.java:
+171)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.nextProxy(
+RouteSelector.java:135)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.next(Route
+Selector.java:84)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.findConne
+ction(ExchangeFinder.java:187)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.findHealt
+hyConnection(ExchangeFinder.java:108
+)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.find(Exch
+angeFinder.java:88)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.Transmitter.newExchange(
+Transmitter.java:169)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ConnectInterceptor.inter
+cept(ConnectInterceptor.java:41)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.cache.CacheInterceptor.intercept(Ca
+cheInterceptor.java:94)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.BridgeInterceptor.intercept(Br
+idgeInterceptor.java:93)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RetryAndFollowUpInterceptor.in
+tercept(RetryAndFollowUpInterceptor.
+java:88)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:16:52.101 10866 11227 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+> 02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: FATAL EXCEPTION: 
+OkHttp Dispatcher
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 12717
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 
+java.lang.SecurityException: 
+Permission denied (missing INTERNET 
+permission?)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at java.net.Inet6Ad
+dressImpl.lookupHostByName(Inet6Addr
+essImpl.java:150)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at java.net.Inet6Ad
+dressImpl.lookupAllHostAddr(Inet6Add
+ressImpl.java:103)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at java.net.InetAdd
+ress.getAllByName(InetAddress.java:1
+152)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.Dns.lamb
+da$static$0(Dns.java:39)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.Dns$$Ext
+ernalSyntheticLambda0.lookup(D8$$Syn
+theticClass:0)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.resetNextI
+netSocketAddress(RouteSelector.java:
+171)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.nextProxy(
+RouteSelector.java:135)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.RouteSelector.next(Route
+Selector.java:84)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.findConne
+ction(ExchangeFinder.java:187)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.findHealt
+hyConnection(ExchangeFinder.java:108
+)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ExchangeFinder.find(Exch
+angeFinder.java:88)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.Transmitter.newExchange(
+Transmitter.java:169)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.connection.ConnectInterceptor.inter
+cept(ConnectInterceptor.java:41)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.cache.CacheInterceptor.intercept(Ca
+cheInterceptor.java:94)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.BridgeInterceptor.intercept(Br
+idgeInterceptor.java:93)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RetryAndFollowUpInterceptor.in
+tercept(RetryAndFollowUpInterceptor.
+java:88)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:142)
+  02-19 13:19:00.019 12717 13213 E 
+AndroidRuntime: 	at okhttp3.internal
+.http.RealInterceptorChain.proceed(R
+ealInterceptorChain.java:117)
+> 02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: Process: 
+com.ttdapp, PID: 9760
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: java.lang.ExceptionI
+nInitializerError
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at com.facebook.rea
+ct.bridge.Arguments.createMap(Unknow
+n Source:0)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at io.invertase.fir
+ebase.messaging.q.i(SourceFile:1)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at io.invertase.fir
+ebase.messaging.t.c(SourceFile:1)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at io.invertase.fir
+ebase.messaging.ReactNativeFirebaseM
+essagingReceiver.onReceive(Unknown 
+Source:68)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleReceiver(ActivityTh
+read.java:5394)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.-$$Nest$mhandleReceiver(U
+nknown Source:0)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:2826)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: Caused by: 
+java.lang.IllegalStateException: 
+NativeLoader has not been 
+initialized.  To use standard 
+native library loading, call 
+NativeLoader.init(new 
+SystemDelegate()).
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at 
+h8.a.e(SourceFile:1)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at 
+h8.a.d(SourceFile:1)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at com.facebook.sol
+oader.SoLoader.r(SourceFile:1)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at com.facebook.rea
+ct.bridge.ReactBridge.staticInit(Unk
+nown Source:29)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	at com.facebook.rea
+ct.bridge.NativeMap.<clinit>(Unknown
+ Source:0)
+  02-19 18:32:08.955  9760  9760 E 
+AndroidRuntime: 	... 14 more
+  02-26 06:15:35.349 12331 12331 F 
+libc    : Fatal signal 31 (SIGSYS), 
+code 1 (SYS_SECCOMP), syscall 116 
+in tid 12331 (dmesg), pid 12331 
+(dmesg)
+  02-26 06:15:35.907 12350 12350 F 
+DEBUG   : Process name is dmesg, 
+uid is 10334, not key_process
+> 03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: Process: 
+com.google.android.apps.classroom, 
+PID: 15368
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: bgi: 
+DartCrashException: http://go/crash/
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at 
+bgh.onMethodCall(PG:37)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at io.flutter.plugi
+n.common.MethodChannel$IncomingMetho
+dCallHandler.onMessage(PG:18)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at io.flutter.embed
+ding.engine.dart.DartMessenger.invok
+eHandler(PG:12)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at io.flutter.embed
+ding.engine.dart.DartMessenger.lambd
+a$dispatchMessageToQueue$0(PG:24)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at io.flutter.embed
+ding.engine.dart.DartMessenger.$r8$l
+ambda$xiVpfGssfwbeQV0MS1TxLCE19hA(PG
+:1)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at io.flutter.embed
+ding.engine.dart.DartMessenger$$Exte
+rnalSyntheticLambda0.run(PG:13)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  03-07 06:17:17.034 15368 15368 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+> 03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: Process: 
+com.simats.a21, PID: 28399
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.a21/com.simats.a21.SettingsAc
+tivity}: 
+java.lang.ClassCastException: 
+android.widget.FrameLayout cannot 
+be cast to 
+android.widget.LinearLayout
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: Caused by: 
+java.lang.ClassCastException: 
+android.widget.FrameLayout cannot 
+be cast to 
+android.widget.LinearLayout
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at com.simats.a21.S
+ettingsActivity.setupThemeSelection(
+SettingsActivity.kt:33)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at com.simats.a21.S
+ettingsActivity.onCreate(SettingsAct
+ivity.kt:27)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.Acti
+vity.performCreate(Activity.java:939
+1)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.Acti
+vity.performCreate(Activity.java:936
+3)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.Inst
+rumentation.callActivityOnCreate(Ins
+trumentation.java:1541)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4598)
+  03-07 10:24:00.337 28399 28399 E 
+AndroidRuntime: 	... 13 more
+> 03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: Process: 
+com.simats.a21, PID: 30836
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.a21/com.simats.a21.SettingsAc
+tivity}: 
+java.lang.ClassCastException: 
+android.widget.FrameLayout cannot 
+be cast to 
+android.widget.LinearLayout
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: Caused by: 
+java.lang.ClassCastException: 
+android.widget.FrameLayout cannot 
+be cast to 
+android.widget.LinearLayout
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at com.simats.a21.S
+ettingsActivity.setupThemeSelection(
+SettingsActivity.kt:33)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at com.simats.a21.S
+ettingsActivity.onCreate(SettingsAct
+ivity.kt:27)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.Acti
+vity.performCreate(Activity.java:939
+1)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.Acti
+vity.performCreate(Activity.java:936
+3)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.Inst
+rumentation.callActivityOnCreate(Ins
+trumentation.java:1541)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4598)
+  03-07 10:24:06.119 30836 30836 E 
+AndroidRuntime: 	... 13 more
+> 03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: Process: 
+com.simats.a21, PID: 31318
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 
+java.lang.SecurityException: 
+Permission Denial: starting Intent 
+{ act=android.media.action.IMAGE_CAP
+TURE xflg=0x4 cmp=com.oplus.camera/.
+component.CapturePhotoActivity 
+mCallingUid=10554 } from 
+ProcessRecord{ada4321 
+31318:com.simats.a21/u0a554} 
+(pid=31318, uid=10554) with revoked 
+permission android.permission.CAMERA
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.os.Parce
+l.createExceptionOrNull(Parcel.java:
+3370)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.os.Parce
+l.createException(Parcel.java:3354)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.os.Parce
+l.readException(Parcel.java:3337)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.os.Parce
+l.readException(Parcel.java:3279)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.app.IAct
+ivityTaskManager$Stub$Proxy.startAct
+ivity(IActivityTaskManager.java:2178
+)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.app.Inst
+rumentation.execStartActivity(Instru
+mentation.java:2026)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.app.Acti
+vity.startActivityForResult(Activity
+.java:6193)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at androidx.activit
+y.ComponentActivity.startActivityFor
+Result(ComponentActivity.kt:694)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at androidx.core.ap
+p.ActivityCompat.startActivityForRes
+ult(ActivityCompat.java:243)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at androidx.activit
+y.ComponentActivity$activityResultRe
+gistry$1.onLaunch(ComponentActivity.
+kt:224)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at androidx.activit
+y.result.ActivityResultRegistry$regi
+ster$2.launch(ActivityResultRegistry
+.kt:130)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at androidx.activit
+y.result.ActivityResultLauncher.laun
+ch(ActivityResultLauncher.kt:40)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at com.simats.a21.P
+ostItemActivity.setupPhotoUpload$lam
+bda$8$lambda$7(PostItemActivity.kt:1
+51)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at com.simats.a21.P
+ostItemActivity$$ExternalSyntheticLa
+mbda6.onClick(D8$$SyntheticClass:0)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at androidx.appcomp
+at.app.AlertController$AlertParams$3
+.onItemClick(AlertController.java:10
+68)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.widget.A
+dapterView.performItemClick(AdapterV
+iew.java:352)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.widget.A
+bsListView.performItemClick(AbsListV
+iew.java:1286)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.widget.A
+bsListView$PerformClick.run(AbsListV
+iew.java:3304)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  03-07 10:26:11.588 31318 31318 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+> 03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: Process: 
+com.simats.a21, PID: 1319
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 
+java.lang.SecurityException: 
+Permission Denial: starting Intent 
+{ act=android.media.action.IMAGE_CAP
+TURE xflg=0x4 cmp=com.oplus.camera/.
+component.CapturePhotoActivity 
+mCallingUid=10554 } from 
+ProcessRecord{ecb80bf 
+1319:com.simats.a21/u0a554} 
+(pid=1319, uid=10554) with revoked 
+permission android.permission.CAMERA
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.os.Parce
+l.createExceptionOrNull(Parcel.java:
+3370)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.os.Parce
+l.createException(Parcel.java:3354)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.os.Parce
+l.readException(Parcel.java:3337)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.os.Parce
+l.readException(Parcel.java:3279)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.app.IAct
+ivityTaskManager$Stub$Proxy.startAct
+ivity(IActivityTaskManager.java:2178
+)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.app.Inst
+rumentation.execStartActivity(Instru
+mentation.java:2026)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.app.Acti
+vity.startActivityForResult(Activity
+.java:6193)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at androidx.activit
+y.ComponentActivity.startActivityFor
+Result(ComponentActivity.kt:694)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at androidx.core.ap
+p.ActivityCompat.startActivityForRes
+ult(ActivityCompat.java:243)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at androidx.activit
+y.ComponentActivity$activityResultRe
+gistry$1.onLaunch(ComponentActivity.
+kt:224)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at androidx.activit
+y.result.ActivityResultRegistry$regi
+ster$2.launch(ActivityResultRegistry
+.kt:130)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at androidx.activit
+y.result.ActivityResultLauncher.laun
+ch(ActivityResultLauncher.kt:40)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at com.simats.a21.P
+ostItemActivity.setupPhotoUpload$lam
+bda$8$lambda$7(PostItemActivity.kt:1
+51)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at com.simats.a21.P
+ostItemActivity$$ExternalSyntheticLa
+mbda6.onClick(D8$$SyntheticClass:0)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at androidx.appcomp
+at.app.AlertController$AlertParams$3
+.onItemClick(AlertController.java:10
+68)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.widget.A
+dapterView.performItemClick(AdapterV
+iew.java:352)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.widget.A
+bsListView.performItemClick(AbsListV
+iew.java:1286)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.widget.A
+bsListView$PerformClick.run(AbsListV
+iew.java:3304)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  03-07 10:26:21.943  1319  1319 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+> 03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: Process: 
+com.simats.a21, PID: 20887
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 
+java.lang.RuntimeException: Unable 
+to start activity ComponentInfo{com.
+simats.a21/com.simats.a21.SettingsAc
+tivity}: 
+java.lang.ClassCastException: 
+android.widget.FrameLayout cannot 
+be cast to 
+android.widget.LinearLayout
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4624)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.handleLaunchActivity(Acti
+vityThread.java:4821)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.LaunchActivityItem.exe
+cute(LaunchActivityItem.java:242)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteNonLifecycleItem(TransactionExe
+cutor.java:138)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecuteTransactionItems(TransactionExe
+cutor.java:108)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.serv
+ertransaction.TransactionExecutor.ex
+ecute(TransactionExecutor.java:85)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread$H.handleMessage(ActivityT
+hread.java:3110)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:115)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.main(ActivityThread.java:
+9952)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at java.lang.reflec
+t.Method.invoke(Native Method)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.RuntimeInit$MethodAndArgsCal
+ler.run(RuntimeInit.java:613)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at com.android.inte
+rnal.os.ZygoteInit.main(ZygoteInit.j
+ava:1074)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: Caused by: 
+java.lang.ClassCastException: 
+android.widget.FrameLayout cannot 
+be cast to 
+android.widget.LinearLayout
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at com.simats.a21.S
+ettingsActivity.setupThemeSelection(
+SettingsActivity.kt:33)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at com.simats.a21.S
+ettingsActivity.onCreate(SettingsAct
+ivity.kt:27)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.Acti
+vity.performCreate(Activity.java:939
+1)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.Acti
+vity.performCreate(Activity.java:936
+3)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.Inst
+rumentation.callActivityOnCreate(Ins
+trumentation.java:1541)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	at android.app.Acti
+vityThread.performLaunchActivity(Act
+ivityThread.java:4598)
+  03-07 10:44:18.759 20887 20887 E 
+AndroidRuntime: 	... 13 more
+> 03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 17558
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 
+java.lang.IllegalStateException: 
+Room cannot verify the data 
+integrity. Looks like you've 
+changed schema but forgot to update 
+the version number. You can simply 
+fix this by increasing the version 
+number. Expected identity hash: 
+7eb3987c0185f058b42c780c5e7d14e6, 
+found: 
+2e5db6adceb0f429db1b89d27bd9c76a
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.checkIdentity(RoomOpenH
+elper.kt:146)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.onOpen(RoomOpenHelper.k
+t:127)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.onOpen(FrameworkSQLite
+OpenHelper.kt:287)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getDatabase
+Locked(SQLiteOpenHelper.java:448)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getWritable
+Database(SQLiteOpenHelper.java:336)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getWritableOrReadableD
+atabase(FrameworkSQLiteOpenHelper.kt
+:232)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.innerGetDatabase(Frame
+workSQLiteOpenHelper.kt:190)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getSupportDatabase(Fra
+meworkSQLiteOpenHelper.kt:151)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er.getWritableDatabase(FrameworkSQLi
+teOpenHelper.kt:104)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.inTransaction(RoomDatabas
+e.kt:632)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.assertNotSuspendingTransa
+ction(RoomDatabase.kt:451)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at com.simats.lungs
+app.data.UserProfileDao_Impl.getProf
+ile(UserProfileDao_Impl.java:436)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity.attemptRegister
+(RegisterActivity.java:79)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity.lambda$onCreate
+$1$com-simats-lungsapp-RegisterActiv
+ity(RegisterActivity.java:48)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity$$ExternalSynthe
+ticLambda1.onClick(D8$$SyntheticClas
+s:0)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-13 13:58:38.625 17558 17558 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+> 03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 19563
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 
+java.lang.IllegalStateException: 
+Room cannot verify the data 
+integrity. Looks like you've 
+changed schema but forgot to update 
+the version number. You can simply 
+fix this by increasing the version 
+number. Expected identity hash: 
+7eb3987c0185f058b42c780c5e7d14e6, 
+found: 
+2e5db6adceb0f429db1b89d27bd9c76a
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.checkIdentity(RoomOpenH
+elper.kt:146)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.onOpen(RoomOpenHelper.k
+t:127)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.onOpen(FrameworkSQLite
+OpenHelper.kt:287)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getDatabase
+Locked(SQLiteOpenHelper.java:448)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getWritable
+Database(SQLiteOpenHelper.java:336)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getWritableOrReadableD
+atabase(FrameworkSQLiteOpenHelper.kt
+:232)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.innerGetDatabase(Frame
+workSQLiteOpenHelper.kt:190)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getSupportDatabase(Fra
+meworkSQLiteOpenHelper.kt:151)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er.getWritableDatabase(FrameworkSQLi
+teOpenHelper.kt:104)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.inTransaction(RoomDatabas
+e.kt:632)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.assertNotSuspendingTransa
+ction(RoomDatabase.kt:451)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at com.simats.lungs
+app.data.UserProfileDao_Impl.findByU
+sername(UserProfileDao_Impl.java:544
+)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity.attemptLogin(Login
+Activity.java:69)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity.lambda$onCreate$1$
+com-simats-lungsapp-LoginActivity(Lo
+ginActivity.java:47)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity$$ExternalSynthetic
+Lambda1.onClick(D8$$SyntheticClass:0
+)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-13 13:58:52.984 19563 19563 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+> 03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 24321
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 
+java.lang.IllegalStateException: 
+Room cannot verify the data 
+integrity. Looks like you've 
+changed schema but forgot to update 
+the version number. You can simply 
+fix this by increasing the version 
+number. Expected identity hash: 
+7eb3987c0185f058b42c780c5e7d14e6, 
+found: 
+2e5db6adceb0f429db1b89d27bd9c76a
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.checkIdentity(RoomOpenH
+elper.kt:146)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.onOpen(RoomOpenHelper.k
+t:127)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.onOpen(FrameworkSQLite
+OpenHelper.kt:287)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getDatabase
+Locked(SQLiteOpenHelper.java:448)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getWritable
+Database(SQLiteOpenHelper.java:336)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getWritableOrReadableD
+atabase(FrameworkSQLiteOpenHelper.kt
+:232)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.innerGetDatabase(Frame
+workSQLiteOpenHelper.kt:190)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getSupportDatabase(Fra
+meworkSQLiteOpenHelper.kt:151)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er.getWritableDatabase(FrameworkSQLi
+teOpenHelper.kt:104)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.inTransaction(RoomDatabas
+e.kt:632)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.assertNotSuspendingTransa
+ction(RoomDatabase.kt:451)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at com.simats.lungs
+app.data.UserProfileDao_Impl.getProf
+ile(UserProfileDao_Impl.java:436)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity.attemptRegister
+(RegisterActivity.java:79)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity.lambda$onCreate
+$1$com-simats-lungsapp-RegisterActiv
+ity(RegisterActivity.java:48)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity$$ExternalSynthe
+ticLambda1.onClick(D8$$SyntheticClas
+s:0)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-13 14:07:08.939 24321 24321 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+> 03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 27708
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 
+java.lang.IllegalStateException: 
+Room cannot verify the data 
+integrity. Looks like you've 
+changed schema but forgot to update 
+the version number. You can simply 
+fix this by increasing the version 
+number. Expected identity hash: 
+7eb3987c0185f058b42c780c5e7d14e6, 
+found: 
+2e5db6adceb0f429db1b89d27bd9c76a
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.checkIdentity(RoomOpenH
+elper.kt:146)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.onOpen(RoomOpenHelper.k
+t:127)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.onOpen(FrameworkSQLite
+OpenHelper.kt:287)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getDatabase
+Locked(SQLiteOpenHelper.java:448)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getWritable
+Database(SQLiteOpenHelper.java:336)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getWritableOrReadableD
+atabase(FrameworkSQLiteOpenHelper.kt
+:232)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.innerGetDatabase(Frame
+workSQLiteOpenHelper.kt:190)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getSupportDatabase(Fra
+meworkSQLiteOpenHelper.kt:151)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er.getWritableDatabase(FrameworkSQLi
+teOpenHelper.kt:104)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.inTransaction(RoomDatabas
+e.kt:632)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.assertNotSuspendingTransa
+ction(RoomDatabase.kt:451)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at com.simats.lungs
+app.data.UserProfileDao_Impl.getProf
+ile(UserProfileDao_Impl.java:436)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity.attemptRegister
+(RegisterActivity.java:79)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity.lambda$onCreate
+$1$com-simats-lungsapp-RegisterActiv
+ity(RegisterActivity.java:48)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity$$ExternalSynthe
+ticLambda1.onClick(D8$$SyntheticClas
+s:0)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-13 14:13:03.689 27708 27708 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+> 03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 29034
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 
+java.lang.IllegalStateException: 
+Room cannot verify the data 
+integrity. Looks like you've 
+changed schema but forgot to update 
+the version number. You can simply 
+fix this by increasing the version 
+number. Expected identity hash: 
+7eb3987c0185f058b42c780c5e7d14e6, 
+found: 
+2e5db6adceb0f429db1b89d27bd9c76a
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.checkIdentity(RoomOpenH
+elper.kt:146)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.onOpen(RoomOpenHelper.k
+t:127)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.onOpen(FrameworkSQLite
+OpenHelper.kt:287)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getDatabase
+Locked(SQLiteOpenHelper.java:448)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getWritable
+Database(SQLiteOpenHelper.java:336)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getWritableOrReadableD
+atabase(FrameworkSQLiteOpenHelper.kt
+:232)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.innerGetDatabase(Frame
+workSQLiteOpenHelper.kt:190)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getSupportDatabase(Fra
+meworkSQLiteOpenHelper.kt:151)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er.getWritableDatabase(FrameworkSQLi
+teOpenHelper.kt:104)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.inTransaction(RoomDatabas
+e.kt:632)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.assertNotSuspendingTransa
+ction(RoomDatabase.kt:451)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at com.simats.lungs
+app.data.UserProfileDao_Impl.findByU
+sername(UserProfileDao_Impl.java:544
+)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity.attemptLogin(Login
+Activity.java:69)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity.lambda$onCreate$1$
+com-simats-lungsapp-LoginActivity(Lo
+ginActivity.java:47)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity$$ExternalSynthetic
+Lambda1.onClick(D8$$SyntheticClass:0
+)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-13 14:13:33.735 29034 29034 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+> 03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 4320
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 
+java.lang.IllegalStateException: 
+Room cannot verify the data 
+integrity. Looks like you've 
+changed schema but forgot to update 
+the version number. You can simply 
+fix this by increasing the version 
+number. Expected identity hash: 
+7eb3987c0185f058b42c780c5e7d14e6, 
+found: 
+2e5db6adceb0f429db1b89d27bd9c76a
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.checkIdentity(RoomOpenH
+elper.kt:146)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.onOpen(RoomOpenHelper.k
+t:127)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.onOpen(FrameworkSQLite
+OpenHelper.kt:287)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getDatabase
+Locked(SQLiteOpenHelper.java:448)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getWritable
+Database(SQLiteOpenHelper.java:336)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getWritableOrReadableD
+atabase(FrameworkSQLiteOpenHelper.kt
+:232)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.innerGetDatabase(Frame
+workSQLiteOpenHelper.kt:190)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getSupportDatabase(Fra
+meworkSQLiteOpenHelper.kt:151)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er.getWritableDatabase(FrameworkSQLi
+teOpenHelper.kt:104)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.inTransaction(RoomDatabas
+e.kt:632)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.assertNotSuspendingTransa
+ction(RoomDatabase.kt:451)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at com.simats.lungs
+app.data.UserProfileDao_Impl.getProf
+ile(UserProfileDao_Impl.java:436)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity.attemptRegister
+(RegisterActivity.java:79)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity.lambda$onCreate
+$1$com-simats-lungsapp-RegisterActiv
+ity(RegisterActivity.java:48)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity$$ExternalSynthe
+ticLambda1.onClick(D8$$SyntheticClas
+s:0)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-13 14:22:13.339  4320  4320 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+> 03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 5041
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 
+java.lang.IllegalStateException: 
+Room cannot verify the data 
+integrity. Looks like you've 
+changed schema but forgot to update 
+the version number. You can simply 
+fix this by increasing the version 
+number. Expected identity hash: 
+7eb3987c0185f058b42c780c5e7d14e6, 
+found: 
+2e5db6adceb0f429db1b89d27bd9c76a
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.checkIdentity(RoomOpenH
+elper.kt:146)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.onOpen(RoomOpenHelper.k
+t:127)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.onOpen(FrameworkSQLite
+OpenHelper.kt:287)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getDatabase
+Locked(SQLiteOpenHelper.java:448)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getWritable
+Database(SQLiteOpenHelper.java:336)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getWritableOrReadableD
+atabase(FrameworkSQLiteOpenHelper.kt
+:232)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.innerGetDatabase(Frame
+workSQLiteOpenHelper.kt:190)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getSupportDatabase(Fra
+meworkSQLiteOpenHelper.kt:151)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er.getWritableDatabase(FrameworkSQLi
+teOpenHelper.kt:104)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.inTransaction(RoomDatabas
+e.kt:632)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.assertNotSuspendingTransa
+ction(RoomDatabase.kt:451)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at com.simats.lungs
+app.data.UserProfileDao_Impl.findByU
+sername(UserProfileDao_Impl.java:544
+)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity.attemptLogin(Login
+Activity.java:69)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity.lambda$onCreate$1$
+com-simats-lungsapp-LoginActivity(Lo
+ginActivity.java:47)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity$$ExternalSynthetic
+Lambda1.onClick(D8$$SyntheticClass:0
+)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-13 14:23:04.098  5041  5041 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+> 03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 32340
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 
+java.lang.IllegalStateException: 
+Room cannot verify the data 
+integrity. Looks like you've 
+changed schema but forgot to update 
+the version number. You can simply 
+fix this by increasing the version 
+number. Expected identity hash: 
+7eb3987c0185f058b42c780c5e7d14e6, 
+found: 
+2e5db6adceb0f429db1b89d27bd9c76a
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.checkIdentity(RoomOpenH
+elper.kt:146)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.onOpen(RoomOpenHelper.k
+t:127)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.onOpen(FrameworkSQLite
+OpenHelper.kt:287)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getDatabase
+Locked(SQLiteOpenHelper.java:448)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getWritable
+Database(SQLiteOpenHelper.java:336)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getWritableOrReadableD
+atabase(FrameworkSQLiteOpenHelper.kt
+:232)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.innerGetDatabase(Frame
+workSQLiteOpenHelper.kt:190)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getSupportDatabase(Fra
+meworkSQLiteOpenHelper.kt:151)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er.getWritableDatabase(FrameworkSQLi
+teOpenHelper.kt:104)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.inTransaction(RoomDatabas
+e.kt:632)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.assertNotSuspendingTransa
+ction(RoomDatabase.kt:451)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at com.simats.lungs
+app.data.UserProfileDao_Impl.findByU
+sername(UserProfileDao_Impl.java:544
+)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity.attemptLogin(Login
+Activity.java:69)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity.lambda$onCreate$1$
+com-simats-lungsapp-LoginActivity(Lo
+ginActivity.java:47)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity$$ExternalSynthetic
+Lambda1.onClick(D8$$SyntheticClass:0
+)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-14 14:00:15.718 32340 32340 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+> 03-14 14:00:38.725   375   375 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 375
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 
+java.lang.IllegalStateException: 
+Room cannot verify the data 
+integrity. Looks like you've 
+changed schema but forgot to update 
+the version number. You can simply 
+fix this by increasing the version 
+number. Expected identity hash: 
+7eb3987c0185f058b42c780c5e7d14e6, 
+found: 
+2e5db6adceb0f429db1b89d27bd9c76a
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.checkIdentity(RoomOpenH
+elper.kt:146)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.onOpen(RoomOpenHelper.k
+t:127)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.onOpen(FrameworkSQLite
+OpenHelper.kt:287)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getDatabase
+Locked(SQLiteOpenHelper.java:448)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getWritable
+Database(SQLiteOpenHelper.java:336)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getWritableOrReadableD
+atabase(FrameworkSQLiteOpenHelper.kt
+:232)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.innerGetDatabase(Frame
+workSQLiteOpenHelper.kt:190)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getSupportDatabase(Fra
+meworkSQLiteOpenHelper.kt:151)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er.getWritableDatabase(FrameworkSQLi
+teOpenHelper.kt:104)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.inTransaction(RoomDatabas
+e.kt:632)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.assertNotSuspendingTransa
+ction(RoomDatabase.kt:451)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at com.simats.lungs
+app.data.UserProfileDao_Impl.getProf
+ile(UserProfileDao_Impl.java:436)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity.attemptRegister
+(RegisterActivity.java:79)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity.lambda$onCreate
+$1$com-simats-lungsapp-RegisterActiv
+ity(RegisterActivity.java:48)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at com.simats.lungs
+app.RegisterActivity$$ExternalSynthe
+ticLambda1.onClick(D8$$SyntheticClas
+s:0)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-14 14:00:38.725   375   375 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+> 03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: FATAL EXCEPTION: 
+main
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: Process: 
+com.simats.lungsapp, PID: 1363
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 
+java.lang.IllegalStateException: 
+Room cannot verify the data 
+integrity. Looks like you've 
+changed schema but forgot to update 
+the version number. You can simply 
+fix this by increasing the version 
+number. Expected identity hash: 
+7eb3987c0185f058b42c780c5e7d14e6, 
+found: 
+2e5db6adceb0f429db1b89d27bd9c76a
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.checkIdentity(RoomOpenH
+elper.kt:146)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at androidx.room.Ro
+omOpenHelper.onOpen(RoomOpenHelper.k
+t:127)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.onOpen(FrameworkSQLite
+OpenHelper.kt:287)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getDatabase
+Locked(SQLiteOpenHelper.java:448)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at android.database
+.sqlite.SQLiteOpenHelper.getWritable
+Database(SQLiteOpenHelper.java:336)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getWritableOrReadableD
+atabase(FrameworkSQLiteOpenHelper.kt
+:232)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.innerGetDatabase(Frame
+workSQLiteOpenHelper.kt:190)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er$OpenHelper.getSupportDatabase(Fra
+meworkSQLiteOpenHelper.kt:151)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at androidx.sqlite.
+db.framework.FrameworkSQLiteOpenHelp
+er.getWritableDatabase(FrameworkSQLi
+teOpenHelper.kt:104)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.inTransaction(RoomDatabas
+e.kt:632)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at androidx.room.Ro
+omDatabase.assertNotSuspendingTransa
+ction(RoomDatabase.kt:451)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at com.simats.lungs
+app.data.UserProfileDao_Impl.findByU
+sername(UserProfileDao_Impl.java:544
+)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity.attemptLogin(Login
+Activity.java:69)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity.lambda$onCreate$1$
+com-simats-lungsapp-LoginActivity(Lo
+ginActivity.java:47)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at com.simats.lungs
+app.LoginActivity$$ExternalSynthetic
+Lambda1.onClick(D8$$SyntheticClass:0
+)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClick(View.java:8177)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at android.view.Vie
+w.performClickInternal(View.java:814
+3)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at android.view.Vie
+w.-$$Nest$mperformClickInternal(Unkn
+own Source:0)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at android.view.Vie
+w$PerformClick.run(View.java:32305)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at android.os.Handl
+er.handleCallback(Handler.java:1027)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at android.os.Handl
+er.dispatchMessage(Handler.java:108)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at android.os.Loope
+r.loopOnce(Looper.java:298)
+  03-14 14:00:54.610  1363  1363 E 
+AndroidRuntime: 	at android.os.Loope
+r.loop(Looper.java:408)
+
+
