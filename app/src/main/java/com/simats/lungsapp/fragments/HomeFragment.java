@@ -54,8 +54,11 @@ public class HomeFragment extends Fragment {
         if (getContext() == null) return;
         
         Executors.newSingleThreadExecutor().execute(() -> {
+            android.content.SharedPreferences prefs = getContext().getSharedPreferences("app_prefs", android.content.Context.MODE_PRIVATE);
+            String username = prefs.getString("username", "");
+            
             AppDatabase db = AppDatabase.getInstance(getContext());
-            List<TrainingSessionEntity> allSessions = db.trainingSessionDao().getAllSessions();
+            List<TrainingSessionEntity> allSessions = db.trainingSessionDao().getAllSessions(username);
             
             int totalSessions = allSessions.size();
             int streak = calculateStreak(allSessions);

@@ -92,25 +92,24 @@ public class RegisterActivity extends AppCompatActivity {
             return;
         }
 
-        // Save to Room DB — single user: update if exists, create if not
+        // Save to Room DB — multi-user support
         android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
         AppDatabase db = AppDatabase.getInstance(this);
-        UserProfileEntity profile = db.userProfileDao().getProfile();
+        UserProfileEntity profile = db.userProfileDao().findByUsername(username);
 
-        if (profile != null) {
-            // Update existing profile with new credentials
-            profile.username = username;
-            profile.password = password;
-            profile.deviceId = prefs.getString("device_id", "unknown_android");
-            profile.updatedAt = System.currentTimeMillis();
-            db.userProfileDao().insertOrUpdate(profile);
-        } else {
-            // Create new user
+        if (profile == null) {
+            // New user registration
             profile = new UserProfileEntity();
             profile.username = username;
             profile.password = password;
             profile.deviceId = prefs.getString("device_id", "unknown_android");
             profile.createdAt = System.currentTimeMillis();
+            profile.updatedAt = System.currentTimeMillis();
+            db.userProfileDao().insertOrUpdate(profile);
+        } else {
+            // Already exists locally, just update password and deviceId
+            profile.password = password;
+            profile.deviceId = prefs.getString("device_id", "unknown_android");
             profile.updatedAt = System.currentTimeMillis();
             db.userProfileDao().insertOrUpdate(profile);
         }

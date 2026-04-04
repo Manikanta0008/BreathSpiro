@@ -3,7 +3,6 @@ package com.simats.lungsapp;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
-import android.view.View;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 
@@ -39,21 +38,11 @@ public class AllHistoryActivity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_all_history);
 
-        View mainView = findViewById(R.id.main);
+        View mainView = findViewById(android.R.id.content);
         if (mainView != null) {
-            int initialPaddingTop = mainView.getPaddingTop();
-            int initialPaddingBottom = mainView.getPaddingBottom();
-            int initialPaddingLeft = mainView.getPaddingLeft();
-            int initialPaddingRight = mainView.getPaddingRight();
-
             ViewCompat.setOnApplyWindowInsetsListener(mainView, (v, insets) -> {
                 Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-                v.setPadding(
-                    initialPaddingLeft + systemBars.left,
-                    initialPaddingTop + systemBars.top,
-                    initialPaddingRight + systemBars.right,
-                    initialPaddingBottom + systemBars.bottom
-                );
+                v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
                 return insets;
             });
         }
@@ -69,9 +58,12 @@ public class AllHistoryActivity extends AppCompatActivity {
 
     private void loadMonths() {
         try {
+            android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
+            String username = prefs.getString("username", "");
+            
             AppDatabase db = AppDatabase.getInstance(this);
-            // Get all sessions ordered by timestamp descending
-            List<TrainingSessionEntity> allSessions = db.trainingSessionDao().getAllSessions();
+            // Get all sessions for this user ordered by timestamp descending
+            List<TrainingSessionEntity> allSessions = db.trainingSessionDao().getAllSessions(username);
 
             if (allSessions == null || allSessions.isEmpty()) {
                 rvMonths.setVisibility(View.GONE);
@@ -92,14 +84,16 @@ public class AllHistoryActivity extends AppCompatActivity {
                     grouped.put(monthYear, md);
                 }
                 MonthData md = grouped.get(monthYear);
-                md.sessionCount++;
-                int score = (int) (((float)session.completedCycles / session.totalCycles) * 100);
-                md.totalScore += score;
+                if (md != null) {
+                    md.sessionCount++;
+                    int score = session.totalCycles > 0 ? (int) (((float)session.completedCycles / session.totalCycles) * 100) : 0;
+                    md.totalScore += score;
+                }
             }
 
             List<MonthAdapter.MonthItem> items = new ArrayList<>();
             for (MonthData md : grouped.values()) {
-                int avgScore = md.totalScore / md.sessionCount;
+                int avgScore = md.sessionCount > 0 ? md.totalScore / md.sessionCount : 0;
                 items.add(new MonthAdapter.MonthItem(md.monthYearStr, md.sessionCount, avgScore, md.sortTimestamp));
             }
 

@@ -76,11 +76,13 @@ public class RecentSessionsActivity extends AppCompatActivity {
         super.onResume();
         loadSessions(); // Refresh when coming back
     }
-
     private void loadSessions() {
         try {
+            android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
+            String username = prefs.getString("username", "");
+            
             AppDatabase db = AppDatabase.getInstance(this);
-            List<TrainingSessionEntity> sessions = db.trainingSessionDao().getRecentSessions(10);
+            List<TrainingSessionEntity> sessions = db.trainingSessionDao().getRecentSessions(username, 10);
 
             if (sessions != null && !sessions.isEmpty()) {
                 // Show sessions

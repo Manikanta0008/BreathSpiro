@@ -200,11 +200,14 @@ public class RespiratoryRateActivity extends AppCompatActivity {
 
     private void saveAndContinue(int bpm) {
         try {
+            android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
+            String username = prefs.getString("username", "");
             com.simats.lungsapp.data.AppDatabase db = com.simats.lungsapp.data.AppDatabase.getInstance(this);
-            com.simats.lungsapp.data.UserProfileEntity profile = db.userProfileDao().getProfile();
+            com.simats.lungsapp.data.UserProfileEntity profile = db.userProfileDao().getProfileByUsername(username);
 
             if (profile == null) {
                 profile = new com.simats.lungsapp.data.UserProfileEntity();
+                profile.username = username;
                 profile.respiratoryRate = bpm;
                 profile.createdAt = System.currentTimeMillis();
                 db.userProfileDao().insertOrUpdate(profile);

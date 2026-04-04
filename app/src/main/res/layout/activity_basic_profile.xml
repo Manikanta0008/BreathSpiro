@@ -97,11 +97,6 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/main_subtitle" />
 
-        <!-- Name Input Removed -->
-        
-        <!-- Age Input -->
-
-        
         <LinearLayout
              android:id="@+id/container_age"
              android:layout_width="match_parent"
@@ -160,9 +155,7 @@
                  android:layout_height="match_parent"
                  android:paddingStart="8dp" 
                  android:background="@null" />
-             <!-- Note: Standard Spinner has a dropdown arrow. If custom arrow needed, layout changes required. -->
-             
-             <!-- Custom Dropdown Arrow -->
+
              <ImageView
                  android:layout_width="24dp"
                  android:layout_height="24dp"
@@ -277,7 +270,7 @@
                 android:layout_width="16dp"
                 android:layout_height="16dp"
                 android:src="@drawable/ic_lock_small"
-                app:tint="@color/text_note_blue" /> <!-- Tint to match blue bg text -->
+                app:tint="@color/text_note_blue" />
 
             <TextView
                 android:layout_width="match_parent"

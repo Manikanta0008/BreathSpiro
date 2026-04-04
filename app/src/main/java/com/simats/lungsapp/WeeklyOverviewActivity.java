@@ -72,8 +72,11 @@ public class WeeklyOverviewActivity extends AppCompatActivity {
 
     private void loadWeeklyStats() {
         try {
+            android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
+            String username = prefs.getString("username", "");
+            
             AppDatabase db = AppDatabase.getInstance(this);
-            List<TrainingSessionEntity> allSessions = db.trainingSessionDao().getAllSessions();
+            List<TrainingSessionEntity> allSessions = db.trainingSessionDao().getAllSessions(username);
 
             // Calculate past 7 days
             Calendar cal = Calendar.getInstance();

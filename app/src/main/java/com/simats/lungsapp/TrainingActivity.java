@@ -283,8 +283,12 @@ public class TrainingActivity extends AppCompatActivity {
         // Save locally to Room Database (100% offline) with real accuracy
         new Thread(() -> {
             try {
+                android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
+                String username = prefs.getString("username", "");
+                
                 com.simats.lungsapp.data.AppDatabase db = com.simats.lungsapp.data.AppDatabase.getInstance(this);
                 com.simats.lungsapp.data.TrainingSessionEntity session = new com.simats.lungsapp.data.TrainingSessionEntity();
+                session.username = username;
                 session.sessionDurationSec = duration;
                 session.breathCount = breaths;
                 session.completedCycles = completed;

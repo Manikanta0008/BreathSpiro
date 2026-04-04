@@ -14,6 +14,9 @@ public class UserProfileEntity {
     // Login credentials
     public String username;
     public String password;
+    
+    // Added Full Name field
+    public String fullName;
 
     // Basic Profile
     public int age;

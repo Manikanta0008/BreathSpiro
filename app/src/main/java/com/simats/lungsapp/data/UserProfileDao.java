@@ -15,6 +15,9 @@ public interface UserProfileDao {
     @Query("SELECT * FROM user_profile LIMIT 1")
     UserProfileEntity getProfile();
 
+    @Query("SELECT * FROM user_profile WHERE username = :username LIMIT 1")
+    UserProfileEntity getProfileByUsername(String username);
+
     @Query("UPDATE user_profile SET age = :age, gender = :gender, height = :height, weight = :weight, updatedAt = :updatedAt WHERE id = :id")
     void updateBasicProfile(int id, int age, String gender, float height, float weight, long updatedAt);
 

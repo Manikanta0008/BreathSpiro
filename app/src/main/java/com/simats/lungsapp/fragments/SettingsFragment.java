@@ -91,6 +91,15 @@ public class SettingsFragment extends Fragment {
             });
         }
 
+        // ==================== EDIT PROFILE ====================
+        View btnEditProfile = view.findViewById(R.id.btn_edit_profile);
+        if (btnEditProfile != null) {
+            btnEditProfile.setOnClickListener(v -> {
+                android.content.Intent intent = new android.content.Intent(getActivity(), com.simats.lungsapp.BasicProfileActivity.class);
+                startActivity(intent);
+            });
+        }
+
         // ==================== LOGOUT ====================
         View btnLogout = view.findViewById(R.id.btn_logout);
         if (btnLogout != null) {
@@ -108,6 +117,15 @@ public class SettingsFragment extends Fragment {
                             .putString("username", null)
                             .apply();
                         
+                        // Clear Local Database (Room)
+                        try {
+                            com.simats.lungsapp.data.AppDatabase db = com.simats.lungsapp.data.AppDatabase.getInstance(requireContext());
+                            db.clearAllTables(); 
+                            android.util.Log.d("LOGOUT", "Local database cleared");
+                        } catch (Exception e) {
+                            android.util.Log.e("LOGOUT", "Error clearing database: " + e.getMessage());
+                        }
+
                         // Force light mode on logout
                         AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
                         

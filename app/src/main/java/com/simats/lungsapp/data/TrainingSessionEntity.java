@@ -9,6 +9,8 @@ public class TrainingSessionEntity {
     @PrimaryKey(autoGenerate = true)
     public int id;
 
+    public String username; // The user who performed this session
+
     public int sessionDurationSec;
     public int breathCount;
     public int completedCycles;

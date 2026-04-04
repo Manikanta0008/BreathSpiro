@@ -112,8 +112,11 @@ public class ProgressFragment extends Fragment {
         if (getContext() == null || view == null) return;
         
         try {
+            android.content.SharedPreferences prefs = getContext().getSharedPreferences("app_prefs", android.content.Context.MODE_PRIVATE);
+            String username = prefs.getString("username", "");
+
             AppDatabase db = AppDatabase.getInstance(getContext());
-            List<TrainingSessionEntity> allSessions = db.trainingSessionDao().getAllSessions();
+            List<TrainingSessionEntity> allSessions = db.trainingSessionDao().getAllSessions(username);
 
             // 1. Calculate Date Range (Sliding Last 7 Days)
             Calendar endCal = Calendar.getInstance();

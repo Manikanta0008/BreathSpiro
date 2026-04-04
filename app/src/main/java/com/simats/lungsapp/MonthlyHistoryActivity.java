@@ -76,9 +76,12 @@ public class MonthlyHistoryActivity extends AppCompatActivity {
 
     private void loadSessionsForMonth(String monthYearTitle) {
         try {
+            android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
+            String username = prefs.getString("username", "");
+            
             AppDatabase db = AppDatabase.getInstance(this);
-            // Get all sessions and filter by month
-            List<TrainingSessionEntity> allSessions = db.trainingSessionDao().getAllSessions();
+            // Get all sessions for this user and filter by month
+            List<TrainingSessionEntity> allSessions = db.trainingSessionDao().getAllSessions(username);
             List<TrainingSessionEntity> filteredSessions = new ArrayList<>();
 
             SimpleDateFormat sdf = new SimpleDateFormat("MMMM yyyy", Locale.getDefault());

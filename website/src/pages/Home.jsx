@@ -15,8 +15,9 @@ function Home() {
                     <div className="flex justify-between items-center h-20">
                         <Link to="/" className="flex items-center gap-2">
                             <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-teal-400 to-emerald-500 flex items-center justify-center">
-                                <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                                <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                    <path d="M7 12c0-3.5 1.5-6 5-6s5 2.5 5 6v3c0 1.5-1.5 3-4 3l-1-2c-1-2-1-3-1-5M7 12v3c0 1.5 1.5 3 4 3l1-2" />
+                                    <path d="M12 6V3" />
                                 </svg>
                             </div>
                             <span className="text-xl font-bold tracking-tight text-white drop-shadow-sm">BreathSpiro</span>

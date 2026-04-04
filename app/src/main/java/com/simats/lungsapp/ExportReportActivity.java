@@ -65,9 +65,12 @@ public class ExportReportActivity extends AppCompatActivity {
         if (btnBack != null) btnBack.setOnClickListener(v -> finish());
 
         // Load real data from Room DB
+        android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
+        String username = prefs.getString("username", "");
+        
         AppDatabase db = AppDatabase.getInstance(this);
-        profile = db.userProfileDao().getProfile();
-        sessions = db.trainingSessionDao().getAllSessions();
+        profile = db.userProfileDao().getProfileByUsername(username);
+        sessions = db.trainingSessionDao().getAllSessions(username);
 
         // Populate preview stats
         int totalSessions = sessions.size();

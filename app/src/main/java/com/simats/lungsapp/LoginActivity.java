@@ -100,7 +100,13 @@ public class LoginActivity extends AppCompatActivity {
 
         Toast.makeText(this, "Welcome back, " + username + "!", Toast.LENGTH_SHORT).show();
 
-        Intent intent = new Intent(LoginActivity.this, OnboardingActivity.class);
+        // Check if profile is complete (e.g., has age set)
+        Intent intent;
+        if (user.age > 0) {
+            intent = new Intent(LoginActivity.this, MainActivity.class);
+        } else {
+            intent = new Intent(LoginActivity.this, OnboardingActivity.class);
+        }
         startActivity(intent);
         finish();
     }

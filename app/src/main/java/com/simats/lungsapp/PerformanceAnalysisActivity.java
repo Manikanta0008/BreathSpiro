@@ -7,6 +7,11 @@ import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.simats.lungsapp.data.AppDatabase;
+import com.simats.lungsapp.data.TrainingSessionEntity;
+
+import java.util.List;
+
 public class PerformanceAnalysisActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -40,10 +45,13 @@ public class PerformanceAnalysisActivity extends AppCompatActivity {
         // If no data or accuracy data passed via intent, load from latest Room session
         if (cycles == 0 || inhaleAcc == -1) {
             try {
-                com.simats.lungsapp.data.AppDatabase db = com.simats.lungsapp.data.AppDatabase.getInstance(this);
-                java.util.List<com.simats.lungsapp.data.TrainingSessionEntity> sessions = db.trainingSessionDao().getRecentSessions(1);
+                android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
+                String username = prefs.getString("username", "");
+
+                AppDatabase db = AppDatabase.getInstance(this);
+                List<TrainingSessionEntity> sessions = db.trainingSessionDao().getRecentSessions(username, 1);
                 if (sessions != null && !sessions.isEmpty()) {
-                    com.simats.lungsapp.data.TrainingSessionEntity latest = sessions.get(0);
+                    TrainingSessionEntity latest = sessions.get(0);
                     if (cycles == 0) cycles = latest.completedCycles;
                     totalCycles = latest.totalCycles;
                     if (durationSec == 0) durationSec = latest.sessionDurationSec;
@@ -78,8 +86,6 @@ public class PerformanceAnalysisActivity extends AppCompatActivity {
                 ? (inhaleAcc + holdAcc + exhaleAcc) / 3 
                 : completionRate;
         setMetric(R.id.tv_metric4_val, R.id.pb_metric4, R.id.tv_metric4_desc, rhythmScore);
-
-        // Metric 5 removed (no longer measuring volume)
 
         // Dynamic recommendation based on REAL overall accuracy
         int finalOverall = (overallAcc >= 0) ? overallAcc : completionRate;

@@ -26,21 +26,23 @@ public class SessionSummaryActivity extends AppCompatActivity {
         setContentView(R.layout.activity_session_summary);
 
         View mainView = findViewById(R.id.root_summary_layout);
-        int initialPaddingTop = mainView.getPaddingTop();
-        int initialPaddingBottom = mainView.getPaddingBottom();
-        int initialPaddingLeft = mainView.getPaddingLeft();
-        int initialPaddingRight = mainView.getPaddingRight();
+        if (mainView != null) {
+            int initialPaddingTop = mainView.getPaddingTop();
+            int initialPaddingBottom = mainView.getPaddingBottom();
+            int initialPaddingLeft = mainView.getPaddingLeft();
+            int initialPaddingRight = mainView.getPaddingRight();
 
-        ViewCompat.setOnApplyWindowInsetsListener(mainView, (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(
-                initialPaddingLeft + systemBars.left,
-                initialPaddingTop + systemBars.top,
-                initialPaddingRight + systemBars.right,
-                initialPaddingBottom + systemBars.bottom
-            );
-            return insets;
-        });
+            ViewCompat.setOnApplyWindowInsetsListener(mainView, (v, insets) -> {
+                Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+                v.setPadding(
+                    initialPaddingLeft + systemBars.left,
+                    initialPaddingTop + systemBars.top,
+                    initialPaddingRight + systemBars.right,
+                    initialPaddingBottom + systemBars.bottom
+                );
+                return insets;
+            });
+        }
 
         ImageView btnBack = findViewById(R.id.btn_back);
         if (btnBack != null) {
@@ -88,8 +90,11 @@ public class SessionSummaryActivity extends AppCompatActivity {
 
         new Thread(() -> {
             try {
+                android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
+                String username = prefs.getString("username", "");
+                
                 AppDatabase db = AppDatabase.getInstance(this);
-                List<TrainingSessionEntity> sessions = db.trainingSessionDao().getRecentSessions(1);
+                List<TrainingSessionEntity> sessions = db.trainingSessionDao().getRecentSessions(username, 1);
                 if (sessions != null && !sessions.isEmpty()) {
                     TrainingSessionEntity latest = sessions.get(0);
                     latest.notes = notesText;
@@ -114,10 +119,13 @@ public class SessionSummaryActivity extends AppCompatActivity {
 
         // If no data passed OR we need DB metrics, load latest session
         try {
-            com.simats.lungsapp.data.AppDatabase db = com.simats.lungsapp.data.AppDatabase.getInstance(this);
-            java.util.List<com.simats.lungsapp.data.TrainingSessionEntity> sessions = db.trainingSessionDao().getRecentSessions(1);
+            android.content.SharedPreferences prefs = getSharedPreferences("app_prefs", MODE_PRIVATE);
+            String username = prefs.getString("username", "");
+
+            AppDatabase db = AppDatabase.getInstance(this);
+            List<TrainingSessionEntity> sessions = db.trainingSessionDao().getRecentSessions(username, 1);
             if (sessions != null && !sessions.isEmpty()) {
-                com.simats.lungsapp.data.TrainingSessionEntity latest = sessions.get(0);
+                TrainingSessionEntity latest = sessions.get(0);
                 if (cycles == 0) cycles = latest.completedCycles;
                 if (totalCycles == 0) totalCycles = latest.totalCycles;
                 if (durationSec == 0) durationSec = latest.sessionDurationSec;
