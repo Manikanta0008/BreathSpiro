@@ -17,7 +17,7 @@ origins = [
     "http://localhost:3000", # Common for React
     "http://127.0.0.1:3000",
     "http://localhost:5173", # Vite
-    "http://180.235.121.245:8007", # New Production IP
+    "http://14.139.187.229:8110", # New Production IP
     "*", # Allow all for development/ngrok
 ]
 

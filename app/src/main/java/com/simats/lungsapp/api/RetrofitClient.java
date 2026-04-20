@@ -6,8 +6,8 @@ import retrofit2.Retrofit;
 import retrofit2.converter.gson.GsonConverterFactory;
 
 public class RetrofitClient {
-    // Latest Ngrok URL from screenshot
-    private static final String BASE_URL = "http://180.235.121.245:8007/";
+    // Latest URL provided by user
+    private static final String BASE_URL = "http://180.235.121.245:8005/";
     
     private static Retrofit retrofit = null;
 
